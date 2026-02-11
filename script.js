@@ -299,12 +299,105 @@ window.enviar = async () => {
     let respostaIA = "";
     const buscaLimpa = prompt.toLowerCase();
 
+    // ===============================
+// PALAVRAS CURTAS IMPORTANTES
+// ===============================
+const palavrasCurtasValidas = [
+    "oi", "ola", "ok", "sim", "nao", "top",
+    "legal", "show", "massa", "valeu"
+];
+
+
+    // ===============================
+// DETECÇÃO DE INTENÇÃO (SIMULADA)
+// ===============================
+let tipoIntencao = "geral";
+
+if (
+    buscaLimpa.startsWith("o que") ||
+    buscaLimpa.startsWith("oq") ||
+    buscaLimpa.includes("o que é") ||
+    buscaLimpa.includes("para que serve") ||
+    buscaLimpa.includes("me explica")
+) {
+    tipoIntencao = "conceito";
+}
+else if (
+    buscaLimpa.includes("como fazer") ||
+    buscaLimpa.includes("como criar") ||
+    buscaLimpa.includes("passo a passo") ||
+    buscaLimpa.includes("exemplo") ||
+    buscaLimpa.includes("codigo")
+) {
+    tipoIntencao = "tutorial";
+}
+else if (
+    buscaLimpa.includes("diferença") ||
+    buscaLimpa.includes("diferença entre") ||
+    buscaLimpa.includes("comparar")
+) {
+    tipoIntencao = "comparacao";
+}
+else if (
+    buscaLimpa.includes("kkk") ||
+    buscaLimpa.includes("haha") ||
+    buscaLimpa.includes("rsrs") ||
+    buscaLimpa.includes("😂") ||
+    buscaLimpa.includes("🤣")
+) {
+    tipoIntencao = "humor";
+}
+else if (
+    buscaLimpa.includes("oi") ||
+    buscaLimpa.includes("ola") ||
+    buscaLimpa.includes("bom dia") ||
+    buscaLimpa.includes("boa tarde") ||
+    buscaLimpa.includes("boa noite")
+) {
+    tipoIntencao = "saudacao";
+}
+console.log("INTENÇÃO DETECTADA:", tipoIntencao);
+
+
     // --- BUSCA DE CONTEXTO LOCAL (Substituindo getDoc) ---
     if (window.chatAtualId) {
         const historicoLocal = JSON.parse(localStorage.getItem("exna_historico") || "[]");
         const chatExistente = historicoLocal.find(h => h.id === window.chatAtualId);
         // categoriaAtual = chatExistente?.assunto || "Geral"; // Caso precise da categoria
     }
+    // ===============================
+// PRIORIDADE TOTAL PARA INTERAÇÃO
+// ===============================
+if (tipoIntencao === "saudacao" && window.jaCumprimentou) {
+    respostaIA = "😄 Já estamos por aqui! Me diga o que você quer fazer agora.";
+    responderIA(respostaIA);
+    return;
+}
+
+if (tipoIntencao === "saudacao") {
+    const saudacoes = [
+        "Oi! 😄 Que bom te ver por aqui. Como posso te ajudar?",
+        "Olá! 👋 Seja bem-vindo! Em que posso ajudar hoje?",
+        "E aí! 😎 Pronto pra criar algo incrível?",
+        "Oi! 😊 Fico feliz em te ver. O que vamos fazer agora?",
+        "Salve! 🚀 Me conta, como posso te ajudar?"
+    ];
+    
+    respostaIA = saudacoes[Math.floor(Math.random() * saudacoes.length)];
+
+    window.jaCumprimentou = true;
+
+    responderIA(respostaIA);
+    return;
+     
+}
+
+if (tipoIntencao === "humor") {
+    respostaIA = "Kkkkk 😂 fico feliz que você curtiu! Quer continuar a resenha ou aprender algo novo?";
+    responderIA(respostaIA);
+    return;
+}
+
 
     // --- SUA LÓGICA DE RESPOSTAS (QUEM SOU EU, CLIMA, CONTA) ---
     if (buscaLimpa === "quem sou eu" || buscaLimpa === "quem eu sou" || buscaLimpa.includes("me conhece")) {
@@ -349,10 +442,51 @@ window.enviar = async () => {
         // conhecimentoExna vem do seu arquivo JSON carregado
         conhecimentoExna.forEach(item => {
             const temaNormalizado = normalizar(item.tema);
-            let pontuacaoAtual = 0;
-            palavrasPrompt.forEach(palavra => {
-                if (palavra.length > 2 && temaNormalizado.includes(palavra)) pontuacaoAtual++;
-            });
+let pontuacaoAtual = 0;
+
+// ===============================
+// FILTRO POR TIPO DE TEMA
+// ===============================
+if (temaNormalizado.startsWith("@saudacao") && tipoIntencao !== "saudacao") return;
+if (temaNormalizado.startsWith("@humor") && tipoIntencao !== "humor") return;
+if (temaNormalizado.startsWith("@elogio") && tipoIntencao !== "elogio") return;
+
+// ===============================
+// PONTUAÇÃO POR PALAVRAS
+// ===============================
+palavrasPrompt.forEach(palavra => {
+    if (
+        (palavra.length > 2 || palavrasCurtasValidas.includes(palavra)) &&
+        temaNormalizado.includes(palavra)
+    ) {
+        pontuacaoAtual += 1;
+    }
+});
+
+// ===============================
+// BÔNUS POR INTENÇÃO
+// ===============================
+if (tipoIntencao === "conceito" && temaNormalizado.includes("o que")) {
+    pontuacaoAtual += 2;
+}
+if (tipoIntencao === "tutorial" && temaNormalizado.includes("como")) {
+    pontuacaoAtual += 3;
+}
+if (tipoIntencao === "comparacao" && temaNormalizado.includes("diferenca")) {
+    pontuacaoAtual += 3;
+}
+if (tipoIntencao === "humor") {
+    pontuacaoAtual += 2;
+}
+
+// ===============================
+// PENALIZA TEMAS MUITO GRANDES
+// ===============================
+const tamanhoTema = temaNormalizado.split(" ").length;
+pontuacaoAtual -= Math.floor(tamanhoTema / 6);
+
+            
+            
 
             if (pontuacaoAtual > maiorPontuacao) {
                 maiorPontuacao = pontuacaoAtual;
@@ -370,13 +504,26 @@ window.enviar = async () => {
             if (opc.length > 0) {
                 respostaIA = opc[0].resposta;
             } else {
-                // FALLBACK: GOOGLE
+                // FALLBACK INTELIGENTE POR INTENÇÃO
                 const buscaUrl = encodeURIComponent(textoOriginal);
-                respostaIA = `<div style="padding:15px; background:rgba(255,255,255,0.05); border-radius:12px; border:1px solid rgba(255,215,0,0.2); text-align:center;">
-                    <p style="font-size:11px; opacity:0.8; margin-bottom:10px;">Ainda estou aprendendo sobre isso, **${nomeLogado}**. O Google pode ajudar:</p>
-                    <button onclick="window.open('https://www.google.com/search?q=${buscaUrl}&udm=14', '_blank')" style="background:linear-gradient(45deg,#FFD700,#FFA500); border:none; padding:10px; border-radius:8px; color:#000; font-weight:bold; cursor:pointer; font-family:'Orbitron'; font-size:10px; width:100%;">🌐 PESQUISAR NO GOOGLE</button>
-                </div>`;
+            
+                if (tipoIntencao === "conceito") {
+                    respostaIA = `Boa pergunta, **${nomeLogado}**! 🤔 Ainda não tenho esse conceito salvo no meu cérebro, mas posso aprender.`;
+                }
+                else if (tipoIntencao === "tutorial") {
+                    respostaIA = `Consigo te ajudar com isso, **${nomeLogado}**! 🚀 Ainda não tenho esse passo a passo salvo. Quer que eu aprenda agora?`;
+                }
+                else if (tipoIntencao === "humor") {
+                    respostaIA = `Kkkkk 😂 gostei da energia! Mesmo quando não entendo tudo, a resenha continua 😅🔥`;
+                }
+                else {
+                    respostaIA = `<div style="padding:15px; background:rgba(255,255,255,0.05); border-radius:12px; border:1px solid rgba(255,215,0,0.2); text-align:center;">
+                        <p style="font-size:11px; opacity:0.8; margin-bottom:10px;">Ainda estou aprendendo sobre isso, **${nomeLogado}**. Posso pesquisar pra você:</p>
+                        <button onclick="window.open('https://www.google.com/search?q=${buscaUrl}&udm=14', '_blank')" style="background:linear-gradient(45deg,#FFD700,#FFA500); border:none; padding:10px; border-radius:8px; color:#000; font-weight:bold; cursor:pointer; font-family:'Orbitron'; font-size:10px; width:100%;">🌐 PESQUISAR NO GOOGLE</button>
+                    </div>`;
+                }
             }
+            
         }
     }
 
@@ -528,64 +675,7 @@ window.sincronizarTudo = () => {
     }
 };
 
-window.enviar = async () => {
-    const input = document.getElementById('userInput') || document.getElementById('user-input');
-    if (!input || !input.value.trim()) return;
 
-    const textoOriginal = input.value.trim();
-    const prompt = normalizar(textoOriginal);
-    const user = window.currentUser;
-    const nomeLogado = user?.nome || "Visitante";
-    const agora = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
-
-    exibirMsg(nomeLogado, textoOriginal, "user-content", agora);
-    input.value = "";
-    if (document.getElementById('welcome-screen')) document.getElementById('welcome-screen').style.display = 'none';
-
-    // AJUSTE MOBILE: Rola para o fim da tela ao enviar
-    const flow = document.getElementById('chat-flow');
-    if(flow) setTimeout(() => flow.scrollTop = flow.scrollHeight, 100);
-
-    let respostaIA = "";
-    const buscaLimpa = prompt.toLowerCase();
-
-    if (buscaLimpa === "quem sou eu" || buscaLimpa.includes("me conhece")) {
-        respostaIA = user ? `Você é **${user.nome}**! 🚀` : "Você é um **Visitante** oficial da EXNA AI.";
-    } else {
-        let melhorOpcao = null;
-        let maiorPontuacao = 0;
-        const palavrasPrompt = prompt.split(" ");
-
-        if (typeof conhecimentoExna !== 'undefined') {
-            conhecimentoExna.forEach(item => {
-                const temaNorm = normalizar(item.tema);
-                let pontos = 0;
-                palavrasPrompt.forEach(p => { if (p.length > 2 && temaNorm.includes(p)) pontos++; });
-                if (pontos > maiorPontuacao) { maiorPontuacao = pontos; melhorOpcao = item; }
-            });
-        }
-        respostaIA = (melhorOpcao && maiorPontuacao > 0) ? melhorOpcao.info : `Ainda não sei sobre isso, **${nomeLogado}**.`;
-    }
-
-    const respostaFormatada = respostaIA.replace(/{nome}/g, nomeLogado);
-    responderIA(respostaFormatada, agora);
-
-    if (user?.email) {
-        let hist = JSON.parse(localStorage.getItem("exna_historico") || "[]");
-        const msgU = { autor: "user", texto: textoOriginal, hora: agora };
-        const msgI = { autor: "ia", texto: respostaFormatada, hora: agora };
-
-        if (!window.chatAtualId) {
-            window.chatAtualId = "chat_" + Date.now();
-            hist.push({ id: window.chatAtualId, email: user.email, assunto: textoOriginal.substring(0, 20), mensagens: [msgU, msgI] });
-        } else {
-            const c = hist.find(h => h.id === window.chatAtualId);
-            if(c) c.mensagens.push(msgU, msgI);
-        }
-        localStorage.setItem("exna_historico", JSON.stringify(hist));
-        window.atualizarHistoricoLateral();
-    }
-};
 
 /* ==========================================================
    PERFIL E LOGIN COM AJUSTES DE ENCAIXE MOBILE
