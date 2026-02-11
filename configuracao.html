@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurações Master • EXNA-NALDOA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --marca-ouro: #FFD700; --bg-body: #0a0a0a; --text-body: #eee;  
+            --card-bg: rgba(255,255,255,0.05); --border-color: rgba(255,255,255,0.1); 
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; transition: 0.2s ease-in-out; }
+        
+        body { 
+            background: var(--bg-body); color: var(--text-body); font-family: 'Inter', sans-serif; 
+            min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+            background-size: cover; background-position: center; background-attachment: fixed;
+        }
+
+        /* HEADER RESPONSIVO */
+        .header-container { 
+            width: 100%; max-width: 1200px; padding: 20px; display: flex; justify-content: space-between; align-items: center; 
+            border-bottom: 1px solid var(--border-color); background: rgba(0,0,0,0.5); backdrop-filter: blur(10px);
+        }
+        .logo { font-family: 'Orbitron'; font-weight: 900; font-size: 1.2rem; }
+        .logo .exna-x { color: var(--marca-ouro) !important; } 
+        .btn-voltar { text-decoration: none; color: inherit; border: 1px solid var(--border-color); padding: 8px 15px; border-radius: 8px; font-size: 10px; font-family: 'Orbitron'; background: rgba(0,0,0,0.3); }
+        
+        /* LAYOUT PRINCIPAL - GRID DINÂMICO */
+        .main-layout { 
+            display: grid; 
+            grid-template-columns: 280px 1fr; 
+            gap: 30px; 
+            width: 95%; 
+            max-width: 1400px; 
+            padding: 30px 0; 
+        }
+
+        /* 📱 AJUSTE AUTOMÁTICO PARA CELULAR */
+        @media (max-width: 950px) {
+            .main-layout {
+                grid-template-columns: 1fr; /* Empilha as colunas no celular */
+                padding: 15px 0;
+            }
+            .sidebar {
+                position: relative !important;
+                top: 0 !important;
+                width: 100% !important;
+                margin-bottom: 20px;
+            }
+            .grid {
+                grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)) !important;
+            }
+            .item { height: 75px !important; }
+            .header-container { padding: 15px; }
+        }
+
+        .sidebar { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 15px; padding: 20px; display: flex; flex-direction: column; gap: 20px; height: fit-content; backdrop-filter: blur(15px); position: sticky; top: 20px; }
+        .content-area { display: flex; flex-direction: column; gap: 30px; }
+        .section { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 15px; padding: 20px; backdrop-filter: blur(10px); }
+        .section-title { font-family: 'Orbitron'; font-size: 11px; color: var(--marca-ouro); margin-bottom: 15px; text-transform: uppercase; letter-spacing: 2px; border-left: 3px solid var(--marca-ouro); padding-left: 10px; }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
+        .item { 
+            height: 85px; border-radius: 12px; cursor: pointer; border: 2px solid transparent;
+            display: flex; align-items: center; justify-content: center; font-size: 8px; font-weight: bold; text-align: center;
+            background-size: cover; background-position: center; position: relative; overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        .item span { z-index: 2; background: rgba(0,0,0,0.7); padding: 5px 10px; border-radius: 5px; line-height: 1.2; color: #fff; width: 90%; }
+        .item:hover { transform: scale(1.03); border-color: rgba(255,215,0,0.5); }
+        .item.active { border-color: var(--marca-ouro); box-shadow: 0 0 20px rgba(255,215,0,0.6); }
+
+        .btn-save { width: 100%; padding: 20px; background: var(--marca-ouro); border: none; border-radius: 12px; font-family: 'Orbitron'; font-weight: 900; cursor: pointer; color: #000; text-transform: uppercase; box-shadow: 0 5px 20px rgba(255, 215, 0, 0.4); }
+        .upload-card { background: rgba(255,215,0,0.1) !important; border: 2px dashed var(--marca-ouro) !important; color: var(--marca-ouro); height: 100px !important; }
+
+        footer { width: 100%; padding: 60px 20px; text-align: center; border-top: 1px solid var(--border-color); margin-top: 40px; font-family: 'Orbitron'; font-size: 11px; letter-spacing: 3px; opacity: 0.6; color: var(--marca-ouro); }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <div class="logo"><span id="logoText">EXNA</span><span class="exna-x">AI</span></div>
+        <a href="index.html" class="btn-voltar">← VOLTAR AO PORTAL</a>
+    </div>
+
+    <div class="main-layout">
+        <aside class="sidebar">
+            <div class="section-title">Upload Master</div>
+            <input type="file" id="fileInput" hidden accept="image/*" onchange="handleFileUpload(this)">
+            <div class="item upload-card" onclick="document.getElementById('fileInput').click()"><span>+ UPLOAD DO<br>DISPOSITIVO</span></div>
+            <button class="btn-save" onclick="saveSettings()">SALVAR ESTILO</button>
+        </aside>
+
+        <main class="content-area">
+            <div class="section">
+                <div class="section-title">15 Tons Claros Premium</div>
+                <div class="grid">
+                    <div class="item" style="background:#ffffff;" onclick="applyTheme('#ffffff','#000','none',this)"><span>PURE WHITE</span></div>
+                    <div class="item" style="background:#F5F5F7;" onclick="applyTheme('#F5F5F7','#1D1D1F','none',this)"><span>APPLE CLOUD</span></div>
+                    <div class="item" style="background:#FFF9E5;" onclick="applyTheme('#FFF9E5','#443300','none',this)"><span>WARM CREAM</span></div>
+                    <div class="item" style="background:#E3E3E3;" onclick="applyTheme('#E3E3E3','#111','none',this)"><span>PLATINUM</span></div>
+                    <div class="item" style="background:#F0F4F8;" onclick="applyTheme('#F0F4F8','#243B53','none',this)"><span>SOFT BLUE</span></div>
+                    <div class="item" style="background:#FAF9F6;" onclick="applyTheme('#FAF9F6','#333','none',this)"><span>OFF WHITE</span></div>
+                    <div class="item" style="background:#FDF5E6;" onclick="applyTheme('#FDF5E6','#5D4037','none',this)"><span>OLD LACE</span></div>
+                    <div class="item" style="background:#F0FFF0;" onclick="applyTheme('#F0FFF0','#2E7D32','none',this)"><span>HONEYDEW</span></div>
+                    <div class="item" style="background:#E6E6FA;" onclick="applyTheme('#E6E6FA','#4B0082','none',this)"><span>LAVENDER</span></div>
+                    <div class="item" style="background:#F0F8FF;" onclick="applyTheme('#F0F8FF','#003366','none',this)"><span>ALICE BLUE</span></div>
+                    <div class="item" style="background:#FFF5EE;" onclick="applyTheme('#FFF5EE','#8B4513','none',this)"><span>SEASHELL</span></div>
+                    <div class="item" style="background:#F5FFFA;" onclick="applyTheme('#F5FFFA','#004D40','none',this)"><span>MINT CREAM</span></div>
+                    <div class="item" style="background:#FFFFF0;" onclick="applyTheme('#FFFFF0','#3E2723','none',this)"><span>IVORY LUX</span></div>
+                    <div class="item" style="background:#E0F7FA;" onclick="applyTheme('#E0F7FA','#006064','none',this)"><span>CYAN ICE</span></div>
+                    <div class="item" style="background:#FAFAFA;" onclick="applyTheme('#FAFAFA','#222','none',this)"><span>SNOW WHITE</span></div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">15 Tons Escuros Luxo</div>
+                <div class="grid">
+                    <div class="item" style="background:#000000;" onclick="applyTheme('#000000','#FFD700','none',this)"><span>PURE BLACK</span></div>
+                    <div class="item" style="background:#0a0a0a;" onclick="applyTheme('#0a0a0a','#eee','none',this)"><span>DARK MODO</span></div>
+                    <div class="item" style="background:#0D1117;" onclick="applyTheme('#0D1117','#C9D1D9','none',this)"><span>GITHUB DARK</span></div>
+                    <div class="item" style="background:#1A202C;" onclick="applyTheme('#1A202C','#EDF2F7','none',this)"><span>DEEP GRAY</span></div>
+                    <div class="item" style="background:#121212;" onclick="applyTheme('#121212','#BB86FC','none',this)"><span>MATERIAL DARK</span></div>
+                    <div class="item" style="background:#1B1B1B;" onclick="applyTheme('#1B1B1B','#FFD700','none',this)"><span>ONYX</span></div>
+                    <div class="item" style="background:#2D3436;" onclick="applyTheme('#2D3436','#DFE6E9','none',this)"><span>DRACULA</span></div>
+                    <div class="item" style="background:#161616;" onclick="applyTheme('#161616','#eee','none',this)"><span>CARBON</span></div>
+                    <div class="item" style="background:#0F172A;" onclick="applyTheme('#0F172A','#94A3B8','none',this)"><span>SLATE NIGHT</span></div>
+                    <div class="item" style="background:#1A2421;" onclick="applyTheme('#1A2421','#D4AF37','none',this)"><span>BRITISH GREEN</span></div>
+                    <div class="item" style="background:#240b0b;" onclick="applyTheme('#240b0b','#eee','none',this)"><span>BURGUNDY</span></div>
+                    <div class="item" style="background:#0b0e24;" onclick="applyTheme('#0b0e24','#eee','none',this)"><span>MIDNIGHT NAVY</span></div>
+                    <div class="item" style="background:#1c1c1c;" onclick="applyTheme('#1c1c1c','#FFD700','none',this)"><span>JET BLACK</span></div>
+                    <div class="item" style="background:#212121;" onclick="applyTheme('#212121','#eee','none',this)"><span>CHARCOAL</span></div>
+                    <div class="item" style="background:#00050a;" onclick="applyTheme('#00050a','#4facfe','none',this)"><span>DEEP ABYSS</span></div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">15 Gradientes Premium</div>
+                <div class="grid">
+                    <div class="item" style="background: linear-gradient(45deg, #FF3CAC, #784BA0, #2B86C5)" onclick="applyTheme('linear-gradient(45deg,#FF3CAC,#784BA0,#2B86C5)','#fff','none',this)"><span>NEON VIBE</span></div>
+                    <div class="item" style="background: linear-gradient(135deg, #FFD700, #B8860B)" onclick="applyTheme('linear-gradient(135deg,#FFD700,#B8860B)','#000','none',this)"><span>GOLD GLOW</span></div>
+                    <div class="item" style="background: linear-gradient(62deg, #8EC5FC, #E0C3FC)" onclick="applyTheme('linear-gradient(62deg,#8EC5FC,#E0C3FC)','#000','none',this)"><span>HOLOGRAPHIC</span></div>
+                    <div class="item" style="background: linear-gradient(45deg, #FBDA61, #FF5ACD)" onclick="applyTheme('linear-gradient(45deg,#FBDA61,#FF5ACD)','#000','none',this)"><span>SUN CANDY</span></div>
+                    <div class="item" style="background: linear-gradient(19deg, #21D4FD, #B721FF)" onclick="applyTheme('linear-gradient(19deg,#21D4FD,#B721FF)','#fff','none',this)"><span>ELECTRIC</span></div>
+                    <div class="item" style="background: linear-gradient(90deg, #FAD961, #F76B1C)" onclick="applyTheme('linear-gradient(90deg,#FAD961,#F76B1C)','#000','none',this)"><span>FLAME</span></div>
+                    <div class="item" style="background: linear-gradient(180deg, #2AF598, #009EFD)" onclick="applyTheme('linear-gradient(180deg,#2AF598,#009EFD)','#000','none',this)"><span>CYBERPUNK</span></div>
+                    <div class="item" style="background: linear-gradient(135deg, #667eea, #764ba2)" onclick="applyTheme('linear-gradient(135deg,#667eea,#764ba2)','#fff','none',this)"><span>ROYAL PURPLE</span></div>
+                    <div class="item" style="background: linear-gradient(to right, #00b09b, #96c93d)" onclick="applyTheme('linear-gradient(to right,#00b09b,#96c93d)','#fff','none',this)"><span>FRESH LIME</span></div>
+                    <div class="item" style="background: linear-gradient(to right, #ff5f6d, #ffc371)" onclick="applyTheme('linear-gradient(to right,#ff5f6d,#ffc371)','#000','none',this)"><span>PEACHY</span></div>
+                    <div class="item" style="background: linear-gradient(to right, #243b55, #141e30)" onclick="applyTheme('linear-gradient(to right,#243b55,#141e30)','#fff','none',this)"><span>DARK LUX</span></div>
+                    <div class="item" style="background: linear-gradient(45deg, #EE9CA7, #FFDDE1)" onclick="applyTheme('linear-gradient(45deg,#EE9CA7,#FFDDE1)','#000','none',this)"><span>ROSE WATER</span></div>
+                    <div class="item" style="background: linear-gradient(135deg, #00DBDE, #FC00FF)" onclick="applyTheme('linear-gradient(135deg,#00DBDE,#FC00FF)','#fff','none',this)"><span>FUTURE FLOW</span></div>
+                    <div class="item" style="background: linear-gradient(45deg, #30cfd0 0%, #330867 100%)" onclick="applyTheme('linear-gradient(45deg,#30cfd0,#330867)','#fff','none',this)"><span>DEEP SPACE</span></div>
+                    <div class="item" style="background: linear-gradient(to right, #833ab4, #fd1d1d, #fcb045)" onclick="applyTheme('linear-gradient(to right,#833ab4,#fd1d1d,#fcb045)','#fff','none',this)"><span>INSTA VIBE</span></div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">15 Paisagens Meta-Stream TV</div>
+                <div class="grid">
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?q=80&w=1200)',this)"><span>OCEANO</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1200)',this)"><span>ALPES</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1502082553048-f009c37129b9?q=80&w=1200)',this)"><span>FLORESTA</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=80&w=1200)',this)"><span>GALÁXIA</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200)',this)"><span>CANYON</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?q=80&w=1200)',this)"><span>AURORA</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1200)',this)"><span>LAGO AZUL</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1200)',this)"><span>SOLAR WOODS</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200)',this)"><span>PÔR DO SOL</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1493246507139-91e8bef99c02?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1493246507139-91e8bef99c02?q=80&w=1200)',this)"><span>PICO NEVADO</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1500673922987-e212871fec22?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1500673922987-e212871fec22?q=80&w=1200)',this)"><span>VALE VERDE</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?q=80&w=1200)',this)"><span>PONTE ZEN</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1426604966848-d7adac402bdb?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1426604966848-d7adac402bdb?q=80&w=1200)',this)"><span>CASCATA</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1505761671935-60b3a74249bf?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1505761671935-60b3a74249bf?q=80&w=1200)',this)"><span>CITY NIGHT</span></div>
+                    <div class="item" style="background-image: url('https://images.unsplash.com/photo-1439405326854-014607f694d7?q=80&w=400')" onclick="applyTheme('#000','#fff','url(https://images.unsplash.com/photo-1439405326854-014607f694d7?q=80&w=1200)',this)"><span>COSTA BRAVA</span></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>EXNA AI - © 2026 Todos os Direitos Reservados  | Desenvolvido por NaldoA</footer>
+
+    <script>
+        // Carrega o estado atual para não perder as configurações ao abrir a página
+        let currentSettings = { 
+            bg: localStorage.getItem('exna-bg') || '#0a0a0a', 
+            txt: localStorage.getItem('exna-txt') || '#eee', 
+            img: localStorage.getItem('exna-img') || 'none' 
+        };
+
+        function applyTheme(bg, txt, img, el) {
+    currentSettings = { bg, txt, img };
+    
+    document.querySelectorAll('.item').forEach(c => c.classList.remove('active'));
+    if(el) el.classList.add('active');
+
+    // Aplica o fundo no preview
+    if (img !== 'none') { 
+        document.body.style.background = `linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), ${img} center/cover no-repeat fixed`; 
+    } else { 
+        document.body.style.background = bg; 
+    }
+
+    // --- LÓGICA DA MARCA SAGRADA (Calcula se a tela é clara ou escura) ---
+    let isLight = false;
+    if (bg.startsWith('#')) {
+        const hex = bg.replace('#', '');
+        const r = parseInt(hex.substr(0, 2), 16);
+        const g = parseInt(hex.substr(2, 2), 16);
+        const b = parseInt(hex.substr(4, 2), 16);
+        const luminosidade = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+        isLight = luminosidade > 0.6;
+    }
+
+    const corTexto = isLight ? '#000000' : '#ffffff';
+    document.body.style.color = corTexto;
+    
+    // Altera a cor do texto "EXNA" no preview (o X continua ouro pelo CSS)
+    const logoText = document.getElementById('logoText');
+    if(logoText) logoText.style.color = corTexto;
+}
+
+        function handleFileUpload(input) {
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = (e) => { 
+                    applyTheme('#000', '#fff', `url(${e.target.result})`, null); 
+                    alert("Paisagem Personalizada Carregada!"); 
+                };
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+
+        function saveSettings() {
+            // Sincroniza com o Index.html usando as chaves master
+            localStorage.setItem('exna-bg', currentSettings.bg);
+            localStorage.setItem('exna-txt', currentSettings.txt);
+            localStorage.setItem('exna-img', currentSettings.img);
+            
+            // Injeta a cor de destaque (ouro) no portal baseado na escolha de texto
+            const finalOuro = (currentSettings.bg === '#ffffff' || currentSettings.bg === '#F5F5F7') ? '#000000' : (currentSettings.txt === '#FFD700' ? '#FFD700' : '#FFD700');
+            localStorage.setItem('exna-theme-color', finalOuro);
+
+            alert("Estilo Master Sincronizado com Sucesso!");
+            window.location.href = 'index.html';
+        }
+
+        window.onload = () => { 
+            applyTheme(currentSettings.bg, currentSettings.txt, currentSettings.img); 
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, viewport-fit=cover">
+    <title>EXNA AI • Portal Oficial</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/tokyo-night-dark.min.css">
+
+    <meta name="author" content="EXNA AI">
+<meta name="application-name" content="EXNA AI">
+<meta name="apple-mobile-web-app-title" content="EXNA AI">
+<meta name="description" content="EXNA AI - Streaming Premium 4K administrado por Naldo A.">
+
+
+<link rel="icon" href="exna.png" type="image/png">
+
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="EXNA AI by NaldoA">
+
+<link rel="apple-touch-icon" href="exna.png">
+<link rel="shortcut icon" href="exna.png">
+
+<meta name="theme-color" content="#00f2ff">
+
+
+<head>
+    <title>EXNA AI | Streaming Premium 4K</title>
+
+    <meta name="apple-mobile-web-app-title" content="EXNA AI">
+    <meta name="application-name" content="EXNA AI">
+    
+    <meta property="og:title" content="EXNA AI - Plataforma Oficial">
+    <meta property="og:site_name" content="EXNA AI">
+
+    </head>
+</head>
+<body>
+
+    <div id="menu-overlay" onclick="toggleMenu()"></div>
+
+    <div id="auth-modal">
+        <div class="auth-card" id="auth-content"></div>
+    </div>
+
+    <aside id="sidebar">
+        <div style="font-family:'Orbitron'; color:#FFD700; font-size:10px; margin: 30px 0 10px;">EXNA ECOSYSTEM</div>
+        <button class="menu-btn" onclick="novoChat()">+ Novo Chat</button>
+        
+        <div class="chat-history" id="history-list">
+            <div style="font-size: 10px; opacity: 0.5; margin-bottom: 10px;">HISTÓRICO RECENTE</div>
+        </div>
+
+       
+
+        <button class="menu-btn" onclick="window.open('https://exnatv.web.app', '_blank')">E<span class="exna-marca-destaque">X</span>NA TV</button>
+        <button class="menu-btn" onclick="window.open('https://naldoaplay.github.io/naldoa/', '_blank')">NaldoA PLAY</button>
+        <button class="menu-btn" onclick="window.location.href='configuracao.html'">⚙ Configuração</button>
+        
+        <div class="user-footer" onclick="abrirPerfil()">
+            <img id="user-pic-sidebar" src="https://cdn-icons-png.flaticon.com/512/149/149071.png">
+            <div id="user-info-sidebar">
+                <div id="user-name-sidebar" style="font-size:13px; font-weight:700">Entrar</div>
+                <div style="font-size:10px; color:#FFD700">Ver Perfil</div>
+            </div>
+        </div>
+        
+</div>
+    </aside>
+
+    <div class="viewport">
+        <header>
+    <button onclick="toggleMenu(event)" style="background:none; border:none; color:#FFD700; font-size:25px; cursor:pointer;">☰</button>
+    <div class="exna-logo-oficial">
+        <span class="exna-text-brand">E</span><span class="exna-marca-destaque">X</span><span class="exna-text-brand">NA</span> 
+        <span class="exna-marca-destaque">A</span><span class="exna-text-brand">I</span>
+    </div>
+</header>
+
+        <div id="welcome-screen">
+            <div class="exna-logo-oficial" style="font-size: 3rem; letter-spacing: 6px;">
+                <span class="exna-text-brand">E</span><span class="exna-marca-destaque">X</span><span class="exna-text-brand">NA</span> 
+                <span class="exna-marca-destaque">A</span><span class="exna-text-brand">I</span>
+            </div>
+            <p id="welcome-msg" style="opacity:0.4; font-family:'Orbitron'; margin-top: 15px;">Ola visitante • Bem-Vindo!</p>
+        </div>
+
+        <main id="chat-flow"></main>
+
+        <div class="input-area">
+            <div class="tool-box-plus" id="toolBox">
+                <button class="tool-item" onclick="document.getElementById('fDoc').click()">📄 Documento <input type="file" id="fDoc" hidden></button>
+                <button class="tool-item" onclick="document.getElementById('fImg').click()">🖼️ Galeria / Foto <input type="file" id="fImg" accept="image/*" hidden></button>
+                
+            </div>
+            
+            <div class="input-bar">
+                <button class="tool-btn-plus" onclick="toggleTools()">+</button>
+                <input type="text" id="userInput" placeholder="Mensagem EXNA AI..." autocomplete="off" onkeydown="if(event.key === 'Enter') enviar()">
+                <button id="sendBtn" onclick="enviar()" style="background:none; border:none; color:#FFD700; cursor:pointer; font-size:20px;">➤</button>
+            </div>
+        </div>  
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script type="importmap">
+      { "imports": { "@google/generative-ai": "https://esm.run/@google/generative-ai" } }
+    </script>
+
+    <script type="module" src="script.js"></script>
+    
+
+</body>
+</html>

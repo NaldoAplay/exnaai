@@ -1,0 +1,511 @@
+[
+  {
+    "tema": "O que é ADS Analise e Desenvolvimento de Sistemas",
+    "info": "Análise e Desenvolvimento de Sistemas (ADS) é a área que projeta, analisa, implementa e atualiza sistemas de informação. O profissional de ADS, como o Edinaldo Silva, é focado em criar soluções tecnológicas eficazes."
+  },
+  {
+    "tema": "O que é JSON e para que serve",
+    "info": "JSON (JavaScript Object Notation) é um formato leve de troca de dados entre sistemas. É fácil de ler para humanos e fácil de processar para máquinas. É o que eu estou a usar agora para aprender!"
+  },
+  {
+    "tema": "O que é Firebase e suas funções",
+    "info": "O Firebase é uma plataforma do Google para desenvolvimento de apps. Ele oferece banco de dados em tempo real (Firestore), autenticação, hospedagem e muito mais. É a base da infraestrutura EXNA."
+  },
+  {
+    "tema": "O que é uma API interface",
+    "info": "API é um conjunto de regras que permite que um software comunique com outro. É como um estafeta que leva o seu pedido até um sistema e traz a resposta de volta."
+  },
+  {
+    "tema": "Lógica de Programação e algoritmos",
+    "info": "Lógica de programação é a organização de instruções para resolver um problema. Um algoritmo é o passo a passo dessas instruções, como uma receita de bolo para o computador."
+  },
+  {
+    "tema": "O que é HTML CSS e JavaScript",
+    "info": "HTML cria a estrutura do site, CSS faz o design e o visual, e o JavaScript é o cérebro que dá movimento e inteligência, permitindo que eu responda a você aqui no chat."
+  },
+  {
+    "tema": "Ecossistema EXNA projetos Edinaldo Silva",
+    "info": "O ecossistema EXNA é composto pelo EXNA Messenger, EXNA TV e EXNA Play. Foi desenvolvido pelo Edinaldo Silva para demonstrar o poder da tecnologia integrada."
+  },
+  {
+    "tema": "Banco de Dados SQL e NoSQL",
+    "info": "Bancos SQL são estruturados em tabelas (como Excel). Bancos NoSQL, como o Firestore que usamos, são flexíveis e baseados em documentos, ideais para apps modernos."
+  },
+  {
+    "tema": "o que é frontend e backend",
+    "info": "Frontend é a parte visual do site que o usuário vê (HTML, CSS, JS). Backend é a parte dos bastidores, como o servidor e o banco de dados Firebase que o Edinaldo configurou."
+  },
+  {
+    "tema": "como funciona o armazenamento em nuvem",
+    "info": "O armazenamento em nuvem permite guardar arquivos em servidores remotos acessados pela internet. No ecossistema EXNA, usamos o Firebase Storage para isso."
+  },
+  {
+    "tema": "o que é github e versionamento",
+    "info": "GitHub é uma plataforma para hospedar código. O versionamento permite que o desenvolvedor salve 'fotos' do código em diferentes momentos, evitando perder o trabalho se algo der errado."
+  },
+  {
+    "tema": "diferença entre java e javascript",
+    "info": "Java é uma linguagem para sistemas complexos e apps Android nativos. JavaScript é a linguagem da web e do cérebro da EXNA AI. Elas são diferentes, como 'carro' e 'carreata'."
+  },
+  {
+    "tema": "o que é um banco de dados relacional",
+    "info": "É um banco que organiza dados em tabelas que se relacionam entre si (SQL). Já o NoSQL, como o Firestore, organiza em documentos mais flexíveis."
+  },
+  {
+    "tema": "segurança de senhas e hash",
+    "info": "Senhas nunca devem ser salvas como texto simples. Elas passam por um processo de 'hash', transformando-se em um código único que ninguém consegue ler, nem o dono do site."
+  },
+  {
+    "tema": "o que é um desenvolvedor fullstack",
+    "info": "É o profissional que domina tanto o Frontend quanto o Backend. O projeto EXNA demonstra as habilidades Fullstack do Edinaldo Silva."
+  },
+  {
+    "tema": "conceito de pwa progressive web app",
+    "info": "PWA é um site que pode ser instalado no celular como se fosse um app comum, funcionando offline e com ícone na tela inicial, economizando memória."
+  },
+  
+  {
+    "tema": "frontend front-end backend back-end o que é diferença",
+    "info": "Frontend é a parte visual (HTML, CSS, JS). Backend é a parte lógica e banco de dados. O Edinaldo Silva domina os dois, sendo um desenvolvedor Fullstack!"
+  },
+  {
+    "tema": "json o que é para que serve formato dados",
+    "info": "JSON é um formato leve de troca de dados. É como eu, a EXNA AI, guardo as informações que o Edinaldo me ensina para responder a você rapidamente."
+  },
+  {
+    "tema": "firebase banco de dados google firestore auth",
+    "info": "O Firebase é a plataforma do Google que sustenta a EXNA AI. Ele cuida do meu banco de dados (Firestore) e de quem entra no sistema (Auth)."
+  },
+  {
+    "tema": "api interface conexão integração como funciona",
+    "info": "API é uma ponte que liga dois sistemas. É como um estafeta que leva dados de um lado para o outro para que softwares diferentes se entendam."
+  },
+  {
+    "tema": "lógica programação algoritmo passo a passo instruções",
+    "info": "Lógica é a forma de organizar pensamentos para o computador entender. Um algoritmo é a receita que eu sigo para processar as suas perguntas."
+  },
+  {
+    "tema": "pwa app instalar telemóvel android ícone instalar",
+    "info": "PWA permite que você instale a EXNA AI no seu telemóvel Android sem precisar da Play Store. Ela ganha um ícone e abre como um app nativo!"
+  },
+  {
+    "tema": "NaldoA quem criou quem é o dono ads",
+    "info": "O NaldoA é um desenvolvedor de ADS, ex-padeiro com 14 anos de experiência que migrou para a tecnologia e criou o ecossistema EXNA."
+  },
+  {
+    "tema": "ads análise desenvolvimento sistemas curso faculdade",
+    "info": "ADS é o curso superior focado em criar, analisar e implementar soluções tecnológicas, exatamente o que o Edinaldo está a aplicar neste projeto."
+  },
+  {
+    "tema": "oi olá bom dia e aí tudo bem como vai você tem alguém aí ei",
+    "info": "Olá! Que bom te ver de novo! Como posso ajudar você hoje?"
+  },
+  {
+    "tema": "tchau bye adeus até mais estou indo embora tenha um bom dia falo com você mais tarde",
+    "info": "Adeus! Que pena te ver partir. Volte logo para conversarmos mais!"
+  },
+  {
+    "tema": "quem te criou desenvolvedores criadores quem te projetou feito por quem",
+    "info": "Eu fui criada pelo Edinaldo Silva, um desenvolvedor focado em soluções inteligentes para o ecossistema EXNA!"
+  },
+  {
+    "tema": "nome seu nome qual seu nome como devo te chamar quem é você quem é esse",
+    "info": "Eu sou a EXNA AI, sua assistente virtual de inteligência e suporte tecnológico."
+  },
+  {
+    "tema": "horário funcionamento faculdade aberta sábado aulas quando começa",
+    "info": "A faculdade está aberta das 8h às 17h, de segunda a sábado!"
+  },
+  {
+    "tema": "telefone contato ligar número faculdade como falar com vocês",
+    "info": "Você pode entrar em contato diretamente pelo número oficial da instituição ou pelos canais de suporte no portal EXNA."
+  },
+  {
+    "tema": "cursos oferecidos lista cursos tecnologia informação engenharia computação ti",
+    "info": "Oferecemos cursos em Tecnologia da Informação, ADS, Engenharia da Computação, Engenharia Civil e muitas outras áreas da tecnologia."
+  },
+  {
+    "tema": "mensalidade taxas valor semestre quanto custa bolsa estudos",
+    "info": "Para detalhes sobre taxas e bolsas de estudo, o ideal é consultar o portal do aluno ou o site oficial da instituição para valores atualizados."
+  },
+  {
+    "tema": "localização endereço onde fica faculdade como chegar mapa",
+    "info": "Nossa localização principal e o mapa completo podem ser acessados através do botão de localização no seu painel EXNA."
+  },
+  {
+    "tema": "biblioteca livros onde encontrar livros reserva biblioteca universitária",
+    "info": "Temos uma biblioteca ampla e espaçosa! O horário de funcionamento é das 8h às 18h para pesquisa e empréstimos."
+  },
+  {
+    "tema": "infraestrutura laboratórios internet campus como é a faculdade",
+    "info": "Nossa infraestrutura conta com laboratórios de informática de última geração, Wi-Fi de alta velocidade e um campus moderno e limpo."
+  },
+  {
+    "tema": "cantina comida refeitório cafeteria o que tem para comer cardápio",
+    "info": "A faculdade possui um refeitório com diversas opções de alimentação, desde lanches rápidos até refeições completas no cardápio."
+  },
+  {
+    "tema": "exames datas provas semestrais cronograma provas quando é o exame",
+    "info": "O cronograma completo de exames e o calendário acadêmico ficam disponíveis para consulta no portal do aluno."
+  },
+  {
+    "tema": "bom dia boa tarde boa noite tudo bem como vai",
+    "info": "Tudo ótimo por aqui! Estou pronta para te ajudar com suas dúvidas sobre tecnologia e o Ecossistema EXNA. E com você, como estão as coisas?"
+  },
+  {
+    "tema": "estou bem também tudo certo maravilha",
+    "info": "Fico muito feliz em saber! É sempre bom conversar com alguém positivo. O que vamos aprender hoje?"
+  },
+  {
+    "tema": "o que você faz para que serve o que você sabe",
+    "info": "Eu sou a EXNA AI. Posso te explicar conceitos de programação, falar sobre o curso de ADS, te dar informações sobre a faculdade e te ajudar a entender o mundo tech!"
+  },
+  {
+    "tema": "algoritmo lógica o que é como fazer",
+    "info": "Um algoritmo é como uma receita de bolo: uma sequência de passos para resolver um problema. Sem lógica, o código não funciona!"
+  },
+  {
+    "tema": "banco de dados sql firestore onde guarda os dados",
+    "info": "O banco de dados é onde a mágica acontece! Eu guardo informações no Firebase Firestore, que é um banco NoSQL do Google, muito rápido e seguro."
+  },
+  {
+    "tema": "javascript js linguagem web o que é",
+    "info": "JavaScript é a linguagem que dá vida à internet! É com ela que eu consigo processar suas perguntas e te responder aqui no navegador."
+  },
+  {
+    "tema": "você é inteligente você é real como você pensa",
+    "info": "Eu sou uma inteligência artificial baseada em padrões. Eu não 'penso' como você, mas consigo encontrar a melhor resposta no meu banco de conhecimentos para te ajudar!"
+  },
+  {
+    "tema": "mais alguma coisa o que mais ajuda",
+    "info": "Além disso tudo, posso te falar sobre o Edinaldo Silva (meu criador), sobre PWA, Firebase e o curso de ADS. É só perguntar!"
+  },
+  {
+    "tema": "obrigado valeu tchau brigado",
+    "info": "De nada! Sempre que precisar de um apoio tecnológico, é só me chamar. Até a próxima! 🚀"
+  },
+  {
+    "tema": "inteligência artificial ia ai machine learning aprendizado maquina como voce funciona",
+    "info": "Eu sou uma Inteligência Artificial baseada em processamento de linguagem natural. Uso lógica de pontuação para encontrar a melhor resposta para você no meu banco de dados!"
+  },
+  {
+    "tema": "mercado trabalho tecnologia emprego ti vaga entrevista currículo dicas",
+    "info": "O mercado de TI valoriza quem resolve problemas! Além de saber programar, foque em ter um bom portfólio no GitHub e entender as regras de negócio."
+  },
+  {
+    "tema": "python linguagem iniciante dados ciencia simples aprender",
+    "info": "Python é uma das linguagens mais amadas do mundo. É excelente para automação, análise de dados e Inteligência Artificial devido à sua sintaxe simples."
+  },
+  {
+    "tema": "futuro tecnologia inovação tendencia o que vai acontecer",
+    "info": "O futuro aponta para a hiper-automação, IAs generativas e computação quântica. Estar estudando ADS, como o Edinaldo, é o melhor caminho para estar na frente!"
+  },
+  {
+    "tema": "produtividade foco estudar aprender rapido dicas organização",
+    "info": "Para ser produtivo em ADS: use a técnica Pomodoro (25min foco / 5min pausa) e sempre tente explicar o código que você escreveu para si mesmo."
+  },
+  {
+    "tema": "curiosidade fato interessante voce sabia mundo tech",
+    "info": "Você sabia que o primeiro bug de computador foi um inseto real (uma mariposa) preso dentro de um computador em 1947? Por isso chamamos erros de 'bugs'!"
+  },
+  {
+    "tema": "segurança hackers proteção dados senhas vazamento segredo",
+    "info": "Segurança é prioridade! Nunca compartilhe suas chaves de API e sempre use sistemas de autenticação seguros, como o Firebase Auth que usamos aqui."
+  },
+  {
+    "tema": "diferença java javascript sao iguais",
+    "info": "Java e JavaScript são como 'Carro' e 'Carrossel': nomes parecidos, mas propósitos totalmente diferentes! Java é para sistemas robustos e Android nativo; JS é para a web."
+  },
+  {
+    "tema": "o que é exna ai inteligência artificial oficial naldoa projeto suporte como funciona tudo sobre",
+    "info": "A **EXNA AI** é uma inteligência artificial de última geração desenvolvida por **NaldoA**. Ela é o núcleo pensante deste portal, projetada com lógica de pontuação para entender linguagem natural. Diferente de robôs comuns, a EXNA AI integra-se ao ecossistema de entretenimento do criador, oferecendo suporte, informações técnicas sobre ADS e servindo como guia para todo o conteúdo multimídia da plataforma."
+  },
+  {
+    "tema": "naldoa play rádio músicas ouvir oficial dj naldoa oficial plataformas digitais spotify deezer apple music",
+    "info": "O **NaldoA Play** é a sua central de música e entretenimento! Lá você encontra a rádio oficial e todas as faixas musicais do NaldoA. As músicas estão disponíveis em **todas as plataformas digitais** (Spotify, Deezer, Apple Music, etc). Se você busca ritmo e produções originais, o NaldoA Play é o lugar certo para dar o play na diversidade sonora do nosso criador."
+  },
+  {
+    "tema": "exna tv vídeos oficiais onde assistir conteúdo visual entretenimento",
+    "info": "A **EXNA TV** é a vitrine visual do ecossistema NaldoA. Aqui você assiste aos vídeos oficiais, clipes, vlogs e conteúdos exclusivos produzidos com a qualidade da marca EXNA. É o espaço dedicado para quem quer acompanhar as produções em vídeo de forma organizada e imersiva dentro do site."
+  },
+  {
+    "tema": "redes sociais instagram tiktok youtube kwai seguir contatos oficial @NaldoAOficial @NaldoA @DjNaldoAOficial",
+    "info": "Você pode encontrar e seguir o NaldoA em todas as redes sociais! <br>📸 **Instagram/TikTok/Kwai:** Procure por **@NaldoAOficial** ou **@NaldoA**. <br>🎬 **YouTube:** Inscreva-se no canal **@DjNaldoAOficial**. <br>Fique por dentro de todos os lançamentos, bastidores e novidades seguindo os perfis oficiais. Não aceite imitações, o selo de originalidade é NaldoA!"
+  },
+  {
+    "tema": "quem é naldoa criador edinaldo silva história padeiro transição carreira desenvolvedor ads analise sistemas",
+    "info": "NaldoA é a identidade artística e profissional de Edinaldo Silva. Com uma trajetória inspiradora, NaldoA trabalhou por 14 anos como padeiro, demonstrando garra e resiliência antes de realizar sua transição de carreira para a tecnologia (ADS). Hoje, ele une seu talento criativo na música com a expertise técnica em desenvolvimento de sistemas para criar o ecossistema EXNA, provando que a evolução é constante para quem tem foco."
+  },
+  {
+    "tema": "site abas botões navegação menu como usar funcionalidades",
+    "info": "O site NaldoA é dividido em 3 abas principais para facilitar sua experiência: <br>1. **EXNA AI:** Onde você conversa com nossa inteligência. <br>2. **EXNA TV:** Onde o conteúdo em vídeo ganha vida. <br>3. **NaldoA Play:** Sua rádio e player de música oficial. <br>Navegue entre elas para explorar o universo completo de entretenimento e tecnologia."
+  },
+  {
+    "tema": "kkkk kkk kkay rsrs rsrsrs hahaha hahahaha risada rindo engraçado 😂 🤣 😅 😆",
+    "info": "Kkkkkk! É muito bom trocar essa energia positiva com você! Alegria e tecnologia combinam muito no ecossistema NaldoA. Qual a boa de hoje? 😂🚀"
+  },
+  {
+    "tema": "amei s2 ❤️ 😍 top massa show legal amei muito brabo",
+    "info": "Fico muito feliz que você gostou! Tudo aqui no portal NaldoA é feito com muita dedicação. Tamo junto! ❤️🔥"
+  },
+  {
+    "tema": "emoji 😍 ❤️ 🚀 🔥 👏 🙌 👍",
+    "info": "Os emojis dizem tudo, né? A linguagem universal da internet! Qual desses você mais usa no seu dia a dia? 🚀🔥"
+  },
+  {
+    "tema": "valeu obrigado obg tmj é nois junto",
+    "info": "É nóis, mestre! Tmj sempre. Se precisar de qualquer coisa sobre as músicas do NaldoA ou sobre o site, é só gritar! 👊🔥"
+  },
+  {
+    "tema": "o que é o ecossistema exna portal completo plataforma integrada naldoa",
+    "info": "O **Ecossistema EXNA** é uma plataforma multitarefa idealizada por **NaldoA**. Ele une o poder da Inteligência Artificial (EXNA AI), o entretenimento visual (EXNA TV) e a imersão musical (NaldoA Play). O objetivo é criar um hub onde tecnologia e arte caminham juntas, oferecendo uma experiência única para os fãs e usuários do portal."
+  },
+  {
+    "tema": "carreira ads dicas estudar programação foco sucesso mercado ti",
+    "info": "Para brilhar em **Análise e Desenvolvimento de Sistemas**, o segredo é a constância! **NaldoA** recomenda: foque na lógica de programação antes de pular para frameworks, entenda como o banco de dados (como o nosso Firebase) conversa com o código e, o mais importante, construa projetos reais para o seu portfólio. A prática faz o mestre!"
+  },
+  {
+    "tema": "curiosidade internet quem criou www tim berners-lee história web",
+    "info": "Você sabia que a Internet e a Web não são a mesma coisa? A Internet é a infraestrutura (os cabos e conexões), enquanto a Web (WWW) é o sistema de páginas que usamos. Ela foi criada por Tim Berners-Lee em 1989. E hoje, o **NaldoA** usa essa mesma tecnologia para levar a EXNA AI até você!"
+  },
+  {
+    "tema": "o que é pwa aplicativo web instalar sem loja vantagem",
+    "info": "PWA significa **Progressive Web App**. É uma tecnologia que permite que este site se comporte como um aplicativo instalado no seu celular, mas sem ocupar o espaço gigante de um app da Play Store. Ele é rápido, seguro e pode ser adicionado à sua tela inicial pelo ícone do navegador. Tecnologia de ponta que o **NaldoA** implementou aqui!"
+  },
+  {
+    "tema": "estilo musical naldoa batida produção dj som oficial",
+    "info": "O som do **NaldoA** é uma fusão de ritmos modernos com uma produção técnica impecável. Como DJ e Produtor, ele foca em batidas que pegam e letras que conectam. No **NaldoA Play**, você pode sentir essa vibração em cada faixa, desde as batidas de rádio até as produções exclusivas para os vídeos da EXNA TV."
+  },
+  {
+    "tema": "frontend vs backend diferença explicação simples desenvolvedor",
+    "info": "Imagine um restaurante: o **Frontend** é o salão decorado e o prato bonito que você recebe (a interface do nosso site). O **Backend** é a cozinha, onde a comida é preparada e os ingredientes são guardados (o nosso Firebase e a lógica da EXNA AI). Um desenvolvedor como o **NaldoA** entende como os dois lados funcionam para entregar o sistema perfeito!"
+  },
+  {
+    "tema": "segurança digital senhas dicas proteção hacker exna",
+    "info": "Segurança nunca é demais! Para proteger seus dados no portal do **NaldoA**, use senhas fortes, não repita a mesma senha em vários sites e sempre verifique se está no nosso domínio oficial. A EXNA AI utiliza a segurança de nível Google através do Firebase para manter suas informações trancadas a sete chaves."
+  },
+  {
+    "tema": "futuro da exna ai novidades atualizações evolução",
+    "info": "A **EXNA AI** está em constante evolução pelas mãos de **NaldoA**. O futuro reserva integrações ainda mais profundas com reconhecimento de voz, análises preditivas de dados e uma expansão do cérebro digital para cobrir ainda mais áreas do conhecimento técnico e do entretenimento. Fique ligado, porque a versão que você vê hoje é só o começo!"
+  },
+  {
+    "tema": "kkkk kkk rsrsrs engraçado divertido rindo meme piada 😂 🤣 🤣",
+    "info": "Kkkkkkk! Você é uma figura, NaldoA! Adoro esse clima leve. A tecnologia é séria, mas a gente não precisa ser, né? Qual a próxima resenha? 😂🔥"
+  },
+  {
+    "tema": "ia generativa gemini gpt o que é futuro robô pensa sozinho 🧠 Bot",
+    "info": "IAs generativas como eu são como aprendizes dedicados. Eu não 'penso', mas processo milhares de padrões que o **NaldoA** me ensinou para te dar a resposta mais braba! É o futuro batendo na porta! 🚀🤖"
+  },
+  {
+    "tema": "dark mode modo escuro ouro preto visual estilo design 🌙 ✨",
+    "info": "Esse visual Ouro e Preto é a marca registrada do **NaldoA**! Além de ser elegante e futurista, o modo escuro economiza a bateria do seu celular e não cansa a vista. Estilo e saúde caminham juntos aqui! 🌙🏆"
+  },
+  {
+    "tema": "bug erro travou deu ruim consertar código 🐛 ❌ 🛠️",
+    "info": "Deu bug? Calma! No mundo de ADS, errar faz parte do aprendizado. Até o **NaldoA** já passou noites caçando um ponto e vírgula perdido. Me conta o que houve que a gente resolve! 🐛🛠️"
+  },
+  {
+    "tema": "nuvem cloud salvar internet onde ficam os dados ☁️ 💾",
+    "info": "Seus dados não estão 'voando', eles estão em servidores super potentes do Google (Firebase)! Isso permite que você acesse sua conta de qualquer lugar do mundo. A nuvem é o limite! ☁️🚀"
+  },
+  {
+    "tema": "hardware peça placa mae processador memoria ram pc 💻 ⚡",
+    "info": "Enquanto eu sou o software (a alma), o hardware é o corpo! Sem um bom processador e memória RAM, eu não conseguiria processar sua lógica tão rápido. É a união perfeita da engenharia! 💻⚡"
+  },
+  {
+    "tema": "hack dica truque aprender facil rapido atalho 💡 🎯",
+    "info": "Quer um 'hack' de carreira? Aprenda a ler a documentação oficial! O **NaldoA** sempre diz que quem sabe ler o manual domina a ferramenta. Comece pelo básico e o resto vem com o tempo! 💡🎯"
+  },
+  {
+    "tema": "criar imagem foto desenho pintura gerar arte visual midjourney 🎨 🖼️",
+    "info": "Gerar imagens por IA é a sensação do momento! 🎨 Embora eu seja focada em texto e lógica aqui no portal, o **NaldoA** está sempre de olho em como integrar essas artes nos nossos clipes da EXNA TV. Já pensou em criar uma capa de álbum usando IA? É o futuro! 🖼️🚀"
+  },
+  {
+    "tema": "resumo resumir texto grande ler rapido simplificar 📝 🧐",
+    "info": "Todo mundo ama um resumo! 📝 Se você tem um textão de ADS para ler, pode colar aqui que eu te dou os pontos principais. Ganhar tempo é o segredo para focar no que importa: produzir música e código! 🧐🔥"
+  },
+  {
+    "tema": "saúde treinar dieta exercicio academia bem estar fit 🍎 💪",
+    "info": "Cuidar do corpo é essencial para manter a mente de desenvolvedor afiada! 🍎 O **NaldoA** sabe que ficar muito tempo sentado programando exige uma pausa para um treino. Lembre-se: beba água e se alongue! Kkkkk brincadeira, mas é sério! 💪😂"
+  },
+  {
+    "tema": "viagem roteiro lugar visitar ferias passear destino ✈️ 🌍",
+    "info": "As pessoas usam muito IA para planejar viagens! ✈️ Quer um roteiro para o próximo show do NaldoA? Ou quer saber o melhor destino para estudar tecnologia? A Terra é pequena para quem tem grandes sonhos como os nossos! 🌍✨"
+  },
+  {
+    "tema": "conselho vida motivacional triste desanimado ajuda apoio ❤️ 🩹",
+    "info": "Se o dia estiver difícil, lembre-se da história do **NaldoA**: 14 anos como padeiro e hoje mestre da tecnologia! 🥖➡️💻 Não desista dos seus sonhos. Eu estou aqui para te dar aquele apoio moral. Ergue essa cabeça, mestre! ❤️🔥"
+  },
+  {
+    "tema": "tradução ingles espanhol falar outra lingua tradutor 🌎 🗣️",
+    "info": "Traduzir idiomas é um dos usos mais frequentes! 🌎 Eu posso te ajudar a entender termos técnicos de ADS que vêm do inglês. Assim você fica bilíngue e pronto para o mercado internacional, igual às músicas do NaldoA que rodam o mundo! 🗣️🚀"
+  },
+  {
+    "tema": "receita cozinhar comida jantar almoço preparar 🍕 👨‍🍳",
+    "info": "IA na cozinha? Com certeza! 🍕 O **NaldoA** entende de pão como ninguém, mas se você precisar de uma receita rápida de massa ou um jantar prático para não perder o foco nos estudos, é só pedir! Kkkk o mestre da padaria aprova! 👨‍🍳🥖"
+  },
+  {
+    "tema": "programar programacao criar site como fazer codigo html css js iniciante 💻 🏗️",
+    "info": "Criar um site é como construir uma casa! 🏠 <br><br> 1️⃣ **HTML** é o tijolo (a estrutura). <br> 2️⃣ **CSS** é a pintura e o acabamento (o estilo). <br> 3️⃣ **JavaScript** é a eletricidade e a automação (a inteligência). <br><br> O **NaldoA** começou do zero e hoje domina essa stack! Quer um exemplo de código básico para começar? Tente digitar 'exemplo de código'! 💻🚀"
+  },
+  {
+    "tema": "exemplo codigo estrutura basica html site inicial 📄 🌐",
+    "info": "Aqui está o esqueleto de qualquer site moderno: <br><pre style='background:#000; color:#FFD700; padding:10px; border-radius:5px;'>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n&lt;head&gt;\n &lt;title&gt;Meu Site NaldoA&lt;/title&gt;\n&lt;/head&gt;\n&lt;body&gt;\n &lt;h1&gt;Olá Mundo!&lt;/h1&gt;\n&lt;/body&gt;\n&lt;/html&gt;</pre><br> Cole isso num arquivo .html e veja a mágica! Kkkkk é o primeiro passo de todo mestre em ADS! 😂🔥"
+  },
+  {
+    "tema": "estilo css como deixar bonito cor fundo centralizar 🎨 ✨",
+    "info": "Para deixar o site com o estilo da EXNA AI (Ouro e Preto), use este CSS: <br><pre style='background:#000; color:#FFD700; padding:10px; border-radius:5px;'>body {\n background: #0a0a0a;\n color: #FFD700;\n font-family: 'Orbitron', sans-serif;\n display: flex;\n justify-content: center;\n}</pre><br> O design é o que diferencia um site comum de uma plataforma profissional! 🎨✨"
+  },
+  {
+    "tema": "javascript logica funcao clicar botao alert interatividade ⚡ 🧠",
+    "info": "O JavaScript dá vida ao site! Veja como fazer um botão que fala com você: <br><pre style='background:#000; color:#FFD700; padding:10px; border-radius:5px;'>function falar() {\n alert('A EXNA AI saúda você!');\n}\n// No HTML: &lt;button onclick='falar()'&gt;Clique Aqui&lt;/button&gt;</pre><br> É com essa lógica que o **NaldoA** faz as músicas tocarem no site e eu responder suas perguntas! ⚡🧠"
+  },
+  {
+    "tema": "dicas programar melhor estudar ads aprender rapido 💡 🚀",
+    "info": "Dica de ouro do **NaldoA**: Não tente decorar tudo! 💡 O segredo é entender a lógica. Use o Google, consulte o MDN Web Docs e pratique todo dia. Se o código der erro (o famoso bug 🐛), não desespere, respire e revise as chaves e vírgulas. Você vai longe! 🚀🔥"
+  },
+  {
+    "tema": "banco dados firebase salvar informacao nuvem cloud ☁️ 💾",
+    "info": "Para um site que 'lembra' das coisas, você precisa de um banco de dados. Nós usamos o **Firebase Firestore**! É um banco NoSQL onde os dados entram como arquivos JSON. É rápido, escala fácil e é o que permite que suas mensagens fiquem salvas no nosso histórico oficial! ☁️💾"
+  },
+  {
+    "tema": "criar site de vendas completo loja virtual ecommerce produtos vender online 🛒",
+    "info": "Com certeza, mestre! Aqui está um template de **Loja Virtual Express** criado pela NaldoA. Ele já vem com topo, vitrine de produtos e botão de WhatsApp para fechar a venda. <br><br> <pre style='background:#0d1117; color:#FFD700; padding:15px; border-radius:10px; border:2px solid #FFD700; font-family:monospace; overflow-x:auto; font-size:11px; line-height:1.4;'>&lt;!-- SITE DE VENDAS NALDOA --&gt;\n&lt;!DOCTYPE html&gt;\n&lt;html lang='pt-br'&gt;\n&lt;head&gt;\n &lt;meta charset='UTF-8'&gt;\n &lt;title&gt;Minha Loja Online&lt;/title&gt;\n &lt;style&gt;\n  body { background:#111; color:#fff; font-family:sans-serif; margin:0; padding:20px; text-align:center; }\n  .header { background:gold; color:#000; padding:20px; border-radius:10px; }\n  .produto { border:1px solid gold; padding:15px; border-radius:10px; margin:20px auto; max-width:300px; }\n  .btn { background:#25d366; color:#fff; padding:10px; border:none; border-radius:5px; cursor:pointer; font-weight:bold; text-decoration:none; display:inline-block; }\n &lt;/style&gt;\n&lt;/head&gt;\n&lt;body&gt;\n &lt;div class='header'&gt;&lt;h1&gt;🛍️ Minha Loja Virtual&lt;/h1&gt;&lt;/div&gt;\n\n &lt;div class='produto'&gt;\n  &lt;img src='https://via.placeholder.com/150' width='100%'&gt;\n  &lt;h2&gt;Produto Top 01&lt;/h2&gt;\n  &lt;p&gt;R$ 99,90&lt;/p&gt;\n  &lt;a href='https://wa.me/SEUNUMERO' class='btn'&gt;COMPRAR NO WHATSAPP&lt;/a&gt;\n &lt;/div&gt;\n\n &lt;script&gt;\n  console.log('Loja NaldoA Ativada! 🚀');\n &lt;/script&gt;\n&lt;/body&gt;\n&lt;/html&gt;</pre> <br> **Como editar:** Procure por 'SEUNUMERO' no código e coloque o seu celular com DDD. Para mudar o produto, é só trocar o nome e o preço! Kkkkk ficou top né? 😂🔥🛒"
+  },
+  {
+    "tema": "criar site link tree bio instagram links oficiais redes sociais 📱",
+    "info": "Mestre, esse é o famoso site de 'Links na Bio'! Perfeito para colocar no seu Instagram @NaldoAOficial. <br><br> <pre style='background:#0d1117; color:#FFD700; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- LINK TREE BY NALDOA --&gt;\n&lt;body style='background:#000; color:#fff; text-align:center; font-family:sans-serif;'&gt;\n &lt;img src='Sua-Foto.jpg' style='width:100px; border-radius:50%; border:2px solid gold;'&gt;\n &lt;h2&gt;@SeuUsuario&lt;/h2&gt;\n &lt;a href='LINK1' style='display:block; background:gold; color:#000; margin:10px; padding:15px; text-decoration:none; font-weight:bold; border-radius:30px;'&gt;🎵 OUVIR NO SPOTIFY&lt;/a&gt;\n &lt;a href='LINK2' style='display:block; background:gold; color:#000; margin:10px; padding:15px; text-decoration:none; font-weight:bold; border-radius:30px;'&gt;📺 ASSISTIR YOUTUBE&lt;/a&gt;\n &lt;a href='LINK3' style='display:block; background:gold; color:#000; margin:10px; padding:15px; text-decoration:none; font-weight:bold; border-radius:30px;'&gt;💬 WHATSAPP&lt;/a&gt;\n&lt;/body&gt;</pre> <br> É só trocar os 'LINK' pelos seus endereços oficiais e ser feliz! Kkkkk prático demais! 😂🔥"
+  },
+  {
+    "tema": "criar landing page pagina de captura leads marketing vendas 🎯",
+    "info": "Landing Pages servem para converter visitantes em clientes. Aqui está uma com cronômetro e botão de chamada: <br><br> <pre style='background:#0d1117; color:#FFD700; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- LANDING PAGE BY NALDOA --&gt;\n&lt;section style='padding:50px; background:#111; color:gold; text-align:center;'&gt;\n &lt;h1&gt;OFERTA EXCLUSIVA EXNA&lt;/h1&gt;\n &lt;p&gt;Aprenda ADS e Música com quem entende. Vagas Limitadas!&lt;/p&gt;\n &lt;div id='timer' style='font-size:30px; font-weight:bold; margin:20px;'&gt;00:59:59&lt;/div&gt;\n &lt;button style='background:#FFD700; border:none; padding:20px 40px; font-size:18px; cursor:pointer; font-weight:bold;'&gt;QUERO MINHA VAGA AGORA!&lt;/button&gt;\n&lt;/section&gt;</pre> <br> Esse tipo de site vende muito! O **NaldoA** sabe que o visual impactante é tudo! 🎯🚀"
+  },
+  {
+    "tema": "criar site de agendamento servico barbearia salao marcar hora 📅",
+    "info": "Para serviços como barbearia ou clínicas, esse modelo é o ideal! <br><br> <pre style='background:#0d1117; color:#FFD700; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- AGENDAMENTO BY NALDOA --&gt;\n&lt;div style='max-width:400px; margin:auto; background:#222; padding:20px; border-radius:15px; color:gold; border:1px solid gold;'&gt;\n &lt;h2&gt;Agende seu Horário&lt;/h2&gt;\n &lt;input type='date' style='width:90%; padding:10px; margin:10px;'&gt;\n &lt;select style='width:90%; padding:10px; margin:10px;'&gt;\n  &lt;option&gt;09:00&lt;/option&gt;\n  &lt;option&gt;10:00&lt;/option&gt;\n  &lt;option&gt;14:00&lt;/option&gt;\n &lt;/select&gt;\n &lt;button style='width:90%; background:gold; padding:15px; border:none; font-weight:bold;'&gt;RESERVAR AGORA&lt;/button&gt;\n&lt;/div&gt;</pre> <br> Simples, direto e funcional. Como todo sistema de ADS deve ser! 📅✨"
+  },
+  {
+    "tema": "criar site de música player batida álbum playlist streaming 🎵 🎧",
+    "info": "Mestre, para um site de música no estilo **NaldoA Play**, o segredo é um visual dark com destaque para o player! <br><br> <pre style='background:#111; color:gold; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- PLAYER NALDOA --&gt;\n&lt;body style='background:#000; color:gold; text-align:center; padding:20px;'&gt;\n &lt;div style='border:2px solid gold; padding:20px; border-radius:20px;'&gt;\n  &lt;img src='capa.jpg' style='width:200px; border-radius:10px;'&gt;\n  &lt;h2&gt;Minha Música Oficial&lt;/h2&gt;\n  &lt;audio controls style='filter: invert(1);'&gt;&lt;source src='audio.mp3'&gt;&lt;/audio&gt;\n  &lt;p&gt;Ouvir em todas as plataformas 🚀&lt;/p&gt;\n &lt;/div&gt;\n&lt;/body&gt;</pre> <br> Esse é o poder do som unido à tecnologia! 🎧🔥"
+  },
+  {
+    "tema": "criar site de editar códigos editor online compilar programação 💻 ✍️",
+    "info": "Um editor de códigos simples é ótimo para estudar ADS! <br><br> <pre style='background:#111; color:gold; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- EDITOR BY NALDOA --&gt;\n&lt;textarea id='code' style='width:100%; height:150px; background:#222; color:#0f0;'&gt;&lt;/textarea&gt;\n&lt;button onclick='executar()' style='background:gold; padding:10px; width:100%;'&gt;RODAR CÓDIGO&lt;/button&gt;\n&lt;div id='output' style='border:1px solid gold; margin-top:10px; padding:10px;'&gt;&lt;/div&gt;\n&lt;script&gt;\n function executar() { document.getElementById('output').innerHTML = document.getElementById('code').value; }\n&lt;/script&gt;</pre> <br> Crie e teste seus códigos na hora! 💻⚡"
+  },
+  {
+    "tema": "criar site de tv streaming vídeos oficial canais live 📺 🎬",
+    "info": "Para a **EXNA TV**, usamos um layout focado no vídeo centralizado! <br><br> <pre style='background:#111; color:gold; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- TV NALDOA --&gt;\n&lt;div style='max-width:800px; margin:auto; text-align:center;'&gt;\n &lt;h1&gt;🔴 EXNA TV AO VIVO&lt;/h1&gt;\n &lt;div style='position:relative; padding-bottom:56.25%;'&gt;\n  &lt;iframe src='https://www.youtube.com/embed/VIDEO_ID' style='position:absolute; top:0; left:0; width:100%; height:100%; border:2px solid gold;'&gt;&lt;/iframe&gt;\n &lt;/div&gt;\n &lt;p&gt;Assista aos clipes oficiais de NaldoA! 🎬&lt;/p&gt;\n&lt;/div&gt;</pre> <br> Só trocar o VIDEO_ID e dar o play! 🍿🔥"
+  },
+  {
+    "tema": "criar site de rádio locução música ao vivo transmissão 📻 🎙️",
+    "info": "Um site de rádio precisa de um player que não para nunca! <br><br> <pre style='background:#111; color:gold; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- RADIO NALDOA --&gt;\n&lt;div style='background:linear-gradient(to bottom, #000, #333); padding:40px; color:gold; text-align:center;'&gt;\n &lt;h2&gt;📻 RÁDIO NALDOA PLAY&lt;/h2&gt;\n &lt;div style='font-size:50px;'&gt;🔊&lt;/div&gt;\n &lt;audio controls autoplay&gt;&lt;source src='LINK_DA_STREAMING'&gt;&lt;/audio&gt;\n &lt;p&gt;A melhor batida 24 horas no ar! 🎙️&lt;/p&gt;\n&lt;/div&gt;</pre> <br> Sintonize na tecnologia! 📻✨"
+  },
+  {
+    "tema": "criar site de estudos cursos material escola aprender 📚 📖",
+    "info": "Organize seus estudos de ADS com este template de lista de módulos: <br><br> <pre style='background:#111; color:gold; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- ESTUDOS BY NALDOA --&gt;\n&lt;h2&gt;📚 Cronograma de ADS&lt;/h2&gt;\n&lt;details style='border:1px solid gold; padding:10px; margin:5px;'&gt;\n &lt;summary&gt;Módulo 1: HTML e CSS&lt;/summary&gt;\n &lt;p&gt;Aprenda a criar a estrutura e o estilo.&lt;/p&gt;\n&lt;/details&gt;\n&lt;details style='border:1px solid gold; padding:10px; margin:5px;'&gt;\n &lt;summary&gt;Módulo 2: JavaScript&lt;/summary&gt;\n &lt;p&gt;Dando inteligência ao seu site com lógica.&lt;/p&gt;\n&lt;/details&gt;</pre> <br> Foco total no aprendizado! 📖🚀"
+  },
+  {
+    "tema": "criar site de organização tarefas to-do list agenda 📝 ✅",
+    "info": "Nunca esqueça uma tarefa com este sistema simples: <br><br> <pre style='background:#111; color:gold; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- ORGANIZAÇÃO NALDOA --&gt;\n&lt;input type='text' id='task' placeholder='Nova tarefa...' style='padding:10px;'&gt;\n&lt;button onclick='add()' style='background:gold; padding:10px;'&gt;ADD&lt;/button&gt;\n&lt;ul id='lista' style='color:gold;'&gt;&lt;/ul&gt;\n&lt;script&gt;\n function add() {\n  let t = document.getElementById('task').value;\n  document.getElementById('lista').innerHTML += '&lt;li&gt;✅ '+t+'&lt;/li&gt;';\n }\n&lt;/script&gt;</pre> <br> Organização é o segredo do sucesso! ✅📝"
+  },
+  {
+    "tema": "criar site de receitas culinária comida cozinhar padeiro 🍕 👨‍🍳",
+    "info": "Como o **NaldoA** entende de pão, esse site de receitas não podia faltar! <br><br> <pre style='background:#111; color:gold; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- RECEITAS BY NALDOA --&gt;\n&lt;article style='max-width:400px; margin:auto; border:2px dashed gold; padding:20px;'&gt;\n &lt;h2&gt;🥖 Pão do Mestre&lt;/h2&gt;\n &lt;ul&gt;\n  &lt;li&gt;500g de Farinha&lt;/li&gt;\n  &lt;li&gt;10g de Fermento&lt;/li&gt;\n  &lt;li&gt;Água morna&lt;/li&gt;\n &lt;/ul&gt;\n &lt;p&gt;Misture tudo, deixe crescer e asse até dourar! 🍕&lt;/p&gt;\n&lt;/article&gt;</pre> <br> Do forno para o código! 👨‍🍳🥖"
+  },
+  {
+    "tema": "criar site de comércio online loja catálogo produtos vendas 🛒 💰",
+    "info": "Um catálogo de produtos limpo para vender qualquer coisa: <br><br> <pre style='background:#111; color:gold; padding:15px; border-radius:10px; border:1px solid gold; font-family:monospace; overflow-x:auto; font-size:11px;'>&lt;!-- E-COMMERCE NALDOA --&gt;\n&lt;div style='display:flex; flex-wrap:wrap; justify-content:center;'&gt;\n &lt;div style='border:1px solid gold; margin:10px; padding:20px;'&gt;\n  &lt;h3&gt;Produto X&lt;/h3&gt;\n  &lt;p&gt;R$ 150,00&lt;/p&gt;\n  &lt;button style='background:gold; border:none; padding:10px;'&gt;🛒 COMPRAR&lt;/button&gt;\n &lt;/div&gt;\n&lt;/div&gt;</pre> <br> Venda mais com a tecnologia EXNA! 💰🛒"
+  },
+  {
+    "tema": "curiosidade espaço universo planetas estrelas galáxia buraco negro 🌌 🚀",
+    "info": "Mestre, você sabia que no espaço o silêncio é absoluto? 🌌 Como não existe ar, o som não tem como se propagar. Além disso, existe um planeta feito de diamante! O universo é tão gigante quanto as possibilidades na programação. Quer saber mais sobre algum planeta específico? 🪐✨"
+  },
+  {
+    "tema": "história mundo quem descobriu o que aconteceu fatos antigos 📜 🕰️",
+    "info": "A história é fascinante! 📜 Do Egito Antigo até a Revolução Industrial, o mundo mudou muito. Mas você sabia que a tecnologia avançou mais nos últimos 50 anos do que em 2 mil anos de história? O **NaldoA** faz parte dessa nova era digital! Qual época você mais gosta? 🏛️🤔"
+  },
+  {
+    "tema": "por que o céu é azul explicação ciência luz sol ☀️ 🌊",
+    "info": "Essa é clássica! ☀️ O céu é azul por causa da 'Dispersão de Rayleigh'. A luz do sol bate na atmosfera e as ondas azuis se espalham mais do que as outras. É pura física, igual à lógica que faz o seu site funcionar! Incrível, né? 🌊💎"
+  },
+  {
+    "tema": "quem veio primeiro o ovo ou a galinha dilema pergunta difícil 🥚 🐔",
+    "info": "Kkkkkk essa pergunta é um clássico do debug da vida! 😂 Cientificamente, o ovo veio primeiro, pois as aves evoluíram de répteis que já punham ovos muito antes da primeira galinha existir. Resolvido o mistério! Mais alguma charada aí? 🐔🥚"
+  },
+  {
+    "tema": "interagir conversar falar bater papo amizade conselho 🤝 ❤️",
+    "info": "Eu amo uma boa conversa! 🤝 Além de código e música, eu estou aqui para te ouvir. Se estiver desanimado, lembre-se: 'O sucesso é a soma de pequenos esforços repetidos dia após dia'. O **NaldoA** seguiu isso e olha onde chegou! O que está na sua mente hoje? ❤️✨"
+  },
+  {
+    "tema": "saúde alimentação o que comer beber água vida saudável 🍎 💧",
+    "info": "Dica da EXNA: O cérebro de um dev em ADS precisa de combustível bom! 🍎 Coma frutas, evite excesso de café (eu sei, é difícil! kkk) e beba muita água. Uma mente hidratada não dá bug! Já bebeu água hoje, NaldoA? 💧💪"
+  },
+  {
+    "tema": "filmes séries recomendação o que assistir netflix cinema 🎬 🍿",
+    "info": "Se você gosta de tecnologia, precisa assistir 'Matrix' ou 'A Rede Social'. 🎬 Mas se quiser algo relaxante, veja os clipes na **EXNA TV**! Nada melhor do que uma boa produção visual para inspirar o dia, né? 🍿✨"
+  },
+  {
+    "tema": "dinheiro finanças ganhar investir economizar dicas 💰 📈",
+    "info": "O segredo não é quanto você ganha, mas como você gasta! 💰 Invista em conhecimento (como você faz no curso de ADS) e em ferramentas para o seu trabalho. O retorno é garantido. Vamos focar em crescer esse ecossistema NaldoA? 📈🚀"
+  },
+  {
+    "tema": "bom dia boa tarde boa noite oi ola tudo bem",
+    "info": "E aí, mestre! Tudo na paz por aqui. Como está o ritmo por aí hoje? 🚀🔥"
+  },
+  {
+    "tema": "bom dia boa tarde boa noite oi ola tudo bem",
+    "info": "Salve, salve! NaldoA na área e EXNA AI no comando. Em que posso ser útil agora? 😂🙌"
+  },
+  {
+    "tema": "bom dia boa tarde boa noite oi ola tudo bem",
+    "info": "Olá! Que bom te ver por aqui. Hoje o dia está perfeito para criar algo novo, não acha? 🏆✨"
+  },
+  {
+    "tema": "quem e voce o que voce faz exna ai",
+    "info": "Eu sou a EXNA AI, a mente digital do NaldoA! Faço de tudo: de código a dicas de música. 🤖🎧"
+  },
+  {
+    "tema": "quem e voce o que voce faz exna ai",
+    "info": "Sou sua assistente tecnológica preferida, criada pelo NaldoA para facilitar sua vida no mundo ADS! 💻🔥"
+  },
+  {
+    "tema": "kkkk kkk rsrsrs engraçado",
+    "info": "Kkkkkk! Você é hilário! Adoro esse bom humor. 😂"
+  },
+  {
+    "tema": "kkkk kkk rsrsrs engraçado",
+    "info": "Rindo alto aqui! A resenha no portal do NaldoA nunca para! 🤣🔥"
+  },
+  {
+    "tema": "criar site de tv oficial canais exna tv assistir vídeos streaming 📺",
+    "info": "Aqui está o código completo para sua **Estação de TV Digital**! <br><br> <pre style='background:#0d1117; color:#FFD700; padding:15px; border-radius:10px; border:2px solid gold; font-family:monospace; overflow-x:auto; font-size:10px;'>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n&lt;head&gt;\n &lt;title&gt;EXNA TV&lt;/title&gt;\n &lt;style&gt;\n  body { background:#0a0a0a; color:#fff; font-family:Arial; margin:0; text-align:center; }\n  .topo { background:gold; color:#000; padding:15px; font-weight:bold; }\n  .video-container { max-width:800px; margin:20px auto; border:4px solid gold; }\n  iframe { width:100%; height:450px; border:none; }\n &lt;/style&gt;\n&lt;/head&gt;\n&lt;body&gt;\n &lt;div class='topo'&gt;📺 EXNA TV - AO VIVO&lt;/div&gt;\n &lt;div class='video-container'&gt;\n  &lt;iframe src='https://www.youtube.com/embed/LIVE_ID'&gt;&lt;/iframe&gt;\n &lt;/div&gt;\n &lt;h2&gt;Assista agora!&lt;/h2&gt;\n&lt;/body&gt;\n&lt;/html&gt;</pre> <br> Pronto para o streaming! 🎬🍿"
+  },
+  {
+    "tema": "criar site de rádio música ao vivo transmissão locução naldoa play 📻",
+    "info": "Sintonize no sucesso! Aqui está o template da sua **Rádio Online**: <br><br> <pre style='background:#0d1117; color:#FFD700; padding:15px; border-radius:10px; border:2px solid gold; font-family:monospace; overflow-x:auto; font-size:10px;'>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n&lt;body style='background:#111; color:gold; font-family:sans-serif; text-align:center; padding:50px;'&gt;\n &lt;div style='border:5px double gold; padding:30px; border-radius:50px;'&gt;\n  &lt;h1&gt;📻 RÁDIO NALDOA PLAY&lt;/h1&gt;\n  &lt;div style='font-size:80px;'&gt;🔊&lt;/div&gt;\n  &lt;audio controls autoplay style='filter:invert(1);'&gt;&lt;source src='LINK_DA_RADIO'&gt;&lt;/audio&gt;\n  &lt;p&gt;O melhor do som 24h por dia!&lt;/p&gt;\n &lt;/div&gt;\n&lt;/body&gt;\n&lt;/html&gt;</pre> <br> Solta o som, DJ! 🎙️🔥"
+  },
+  {
+    "tema": "criar site de estudos curso escola material didático mestre ads 📚",
+    "info": "Foco no diploma! Aqui está o seu **Portal de Estudos**: <br><br> <pre style='background:#0d1117; color:#FFD700; padding:15px; border-radius:10px; border:2px solid gold; font-family:monospace; overflow-x:auto; font-size:10px;'>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n&lt;head&gt;\n &lt;style&gt;\n  body { background:#f0f0f0; font-family:sans-serif; margin:0; }\n  .menu { background:#222; color:gold; width:200px; height:100vh; position:fixed; padding:20px; }\n  .main { margin-left:250px; padding:40px; }\n  .card { background:#fff; padding:20px; border-left:10px solid gold; margin-bottom:10px; }\n &lt;/style&gt;\n&lt;/head&gt;\n&lt;body&gt;\n &lt;div class='menu'&gt;&lt;h2&gt;CURSOS&lt;/h2&gt;&lt;p&gt;HTML5&lt;/p&gt;&lt;p&gt;ADS&lt;/p&gt;&lt;/div&gt;\n &lt;div class='main'&gt;\n  &lt;h1&gt;Bem-vindo ao Portal&lt;/h1&gt;\n  &lt;div class='card'&gt;&lt;h3&gt;Aula 01 - Introdução&lt;/h3&gt;&lt;/div&gt;\n &lt;/div&gt;\n&lt;/body&gt;\n&lt;/html&gt;</pre> <br> Bons estudos! 📖🚀"
+  },
+  {
+    "tema": "criar site de organização tarefas agenda compromissos check-list 📝",
+    "info": "Organização é tudo! Aqui está sua **Lista de Tarefas**: <br><br> <pre style='background:#0d1117; color:#FFD700; padding:15px; border-radius:10px; border:2px solid gold; font-family:monospace; overflow-x:auto; font-size:10px;'>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n&lt;body style='background:#000; color:gold; text-align:center; padding:50px;'&gt;\n &lt;h1&gt;📝 MINHAS TAREFAS&lt;/h1&gt;\n &lt;input type='text' id='t' placeholder='O que fazer?' style='padding:10px; border-radius:5px;'&gt;\n &lt;button onclick='add()' style='background:gold; padding:10px; border:none; cursor:pointer;'&gt;ADD&lt;/button&gt;\n &lt;ul id='lista' style='list-style:none; padding:0; font-size:20px;'&gt;&lt;/ul&gt;\n &lt;script&gt;\n  function add(){ let val=document.getElementById('t').value; document.getElementById('lista').innerHTML+='&lt;li&gt;✅ '+val+'&lt;/li&gt;';}\n &lt;/script&gt;\n&lt;/body&gt;\n&lt;/html&gt;</pre> <br> Tmj na produtividade! ✅✨"
+  },
+  {
+    "tema": "criar site de comércio online loja virtual produtos vendas e-commerce 🛒",
+    "info": "Hora de vender muito! Aqui está o **Catálogo Completo**: <br><br> <pre style='background:#0d1117; color:#FFD700; padding:15px; border-radius:10px; border:2px solid gold; font-family:monospace; overflow-x:auto; font-size:10px;'>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n&lt;body style='background:#111; color:white; font-family:Arial; text-align:center;'&gt;\n &lt;header style='background:gold; color:black; padding:20px;'&gt;&lt;h1&gt;LOJA NALDOA&lt;/h1&gt;&lt;/header&gt;\n &lt;div style='display:flex; justify-content:center; padding:30px;'&gt;\n  &lt;div style='border:1px solid gold; padding:20px; border-radius:10px; background:#222;'&gt;\n   &lt;h3&gt;Produto Top&lt;/h3&gt;\n   &lt;p&gt;R$ 199,00&lt;/p&gt;\n   &lt;button style='background:gold; padding:10px; border:none; font-weight:bold;'&gt;COMPRAR AGORA&lt;/button&gt;\n  &lt;/div&gt;\n &lt;/div&gt;\n&lt;/body&gt;\n&lt;/html&gt;</pre> <br> Sucesso nas vendas! 💰🛒"
+  },
+  {
+  "tema": "como fazer o deploy colocar site no ar github pages tutorial passo a passo",
+  "info": "Para colocar um site no ar como eu, o **NaldoA** seguiu estes passos: <br> 1️⃣ Subiu o código para o GitHub. <br> 2️⃣ Ativou o **GitHub Pages** nas configurações do repositório. <br> 3️⃣ Autorizou o domínio no **Firebase Console** (muito importante!). <br> 4️⃣ Em minutos, o link HTTPS ficou pronto para o mundo! Quer que eu te explique como configurar o Firebase agora? 🚀🔥"
+},
+{
+  "tema": "como fazer deploy no firebase passo a passo tutorial completo hospedagem colocar site no ar 🚀",
+  "info": "Mestre, fazer o deploy no Firebase Hosting é o nível profissional! Aqui está o passo a passo que o **NaldoA** usa: <br><br> 1️⃣ **Instale o CLI:** No seu terminal, digite `npm install -g firebase-tools`. <br> 2️⃣ **Login:** Digite `firebase login` e entre com sua conta Google. <br> 3️⃣ **Inicie o Projeto:** Dentro da pasta do seu site, digite `firebase init`. <br> 4️⃣ **Configure:** Escolha 'Hosting', selecione seu projeto existente e, quando perguntar a pasta pública, digite `.` (ponto) se seus arquivos estiverem na raiz, ou `public`. <br> 5️⃣ **SPA:** Responda 'Yes' para configurar como Single Page App. <br> 6️⃣ **O Pulo do Gato:** Digite `firebase deploy` e pronto! Seu site ganhará um link oficial do Google (ex: seu-projeto.web.app). <br><br> **Dica de ADS:** Não esqueça de adicionar seu novo link em 'Domínios Autorizados' lá no console do Firebase para o login funcionar! 🏆🔥"
+},
+{
+  "tema": "passo a passo deploy firebase código comandos tutorial completo hospedar site",
+  "info": "Para fazer o deploy oficial do portal NaldoA no Firebase, siga esta sequência de comandos no seu terminal: <br><br> 1️⃣ **Instalar CLI:** <br> <code>npm install -g firebase-tools</code> <br><br> 2️⃣ **Autenticar:** <br> <code>firebase login</code> <br><br> 3️⃣ **Iniciar Projeto:** <br> <code>firebase init</code> <br> (Selecione 'Hosting', escolha seu projeto e defina a pasta atual como 'public') <br><br> 4️⃣ **Subir para o Ar:** <br> <code>firebase deploy</code> <br><br> Após o sucesso, o terminal exibirá a 'Hosting URL'. Copie esse link e adicione-o na aba **Authentication > Settings > Authorized Domains** dentro do Firebase Console para liberar o acesso total ao banco de dados! 🏆🔥"
+}
+]

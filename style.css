@@ -1,0 +1,286 @@
+/* ==========================================================
+   1. VARIÁVEIS DE CORES E ESTILOS (SISTEMA NALDOA)
+   ========================================================== */
+:root {
+    --bg: #0a0a0a; 
+    --text: #e0e0e0; 
+    --ouro: #FFD700; /* ESTA VARIÁVEL É OBRIGATÓRIA PARA A SINCRONIA */
+    --border: rgba(255,255,255,0.1);
+    --input-bg: rgba(20, 20, 20, 0.8); 
+    --user-balloon: rgba(255, 255, 255, 0.05);
+}
+
+/* IMPORTANTE: Troque todos os #FFD700 fixos por var(--ouro) */
+.exna-marca-destaque, .label, .close-auth, .auth-link, .tool-item:hover { 
+    color: var(--ouro) !important; 
+}
+
+.btn-main, .tool-btn-plus, #user-pic-sidebar, .auth-card, .ai-content { 
+    border-color: var(--ouro) !important; 
+}
+
+.btn-main, .tool-btn-plus, ::-webkit-scrollbar-thumb:hover { 
+    background: var(--ouro) !important; 
+}
+
+.ai-content { 
+    border-left: 2px solid var(--ouro) !important; 
+    background: color-mix(in srgb, var(--ouro), transparent 95%); 
+}
+
+/* ==========================================================
+   2. CONFIGURAÇÕES GERAIS E BODY
+   ========================================================== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { 
+    background: var(--bg); 
+    color: var(--text); 
+    font-family: 'Inter', sans-serif; 
+    height: 100vh; 
+    display: flex; 
+    overflow: hidden; 
+    background-size: cover !important;
+    background-position: center !important;
+    background-attachment: fixed !important;
+    transition: background 0.5s ease;
+}
+
+/* ==========================================================
+   3. MENU LATERAL (SIDEBAR) E SOBREPOSIÇÃO
+   ========================================================== */
+#sidebar { 
+    width: 280px; height: 100%; 
+    background: rgba(10, 10, 10, 0.9); 
+    backdrop-filter: blur(15px);
+    border-right: 1px solid var(--border); 
+    position: fixed; left: -280px; z-index: 2000; transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+    padding: 20px; display: flex; flex-direction: column; 
+}
+#sidebar.active { left: 0; }
+#menu-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 1000; display: none; }
+
+/* MARCA OFICIAL EXNA AI (NALDOA) */
+.exna-logo-oficial { font-family: 'Orbitron'; font-weight: 900; letter-spacing: 2px; }
+.exna-text-brand { color: var(--text); transition: 0.3s; }
+.exna-marca-destaque { color: var(--ouro) !important; text-shadow: 0 0 10px rgba(255, 215, 0, 0.3); font-weight: 900; }
+
+.menu-btn { width: 100%; padding: 12px; background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: inherit; border-radius: 8px; cursor: pointer; margin-bottom: 10px; text-align: left; font-size: 13px; font-family: 'Inter'; outline: none; transition: 0.2s; }
+.menu-btn:hover { background: rgba(255,215,0,0.1); border-color: var(--ouro); color: var(--ouro); }
+
+.chat-history { flex: 1; overflow-y: auto; margin-top: 10px; border-top: 1px solid var(--border); padding-top: 10px; }
+.history-item { padding: 8px; font-size: 12px; opacity: 0.6; cursor: pointer; border-radius: 5px; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.history-item:hover { background: rgba(255,215,0,0.1); opacity: 1; color: var(--ouro); }
+
+/* ==========================================================
+   4. MODAIS E CARTÕES DE AUTENTICAÇÃO
+   ========================================================== */
+#auth-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.95); z-index: 3000; display: none; align-items: center; justify-content: center; backdrop-filter: blur(10px); }
+.auth-card { background: #111; border: 1px solid var(--ouro); padding: 30px; width: 95%; max-width: 400px; border-radius: 20px; text-align: center; color: #fff; position: relative; max-height: 90vh; overflow-y: auto; }
+.close-auth { position: absolute; top: 15px; right: 20px; color: var(--ouro); cursor: pointer; font-weight: bold; font-size: 18px; font-family: 'Orbitron'; }
+.auth-input { width: 100%; padding: 12px; margin: 8px 0; background: #000; border: 1px solid #333; color: #fff; border-radius: 8px; outline: none; }
+.btn-main { width: 100%; padding: 14px; background: var(--ouro); color: #000; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-family: 'Orbitron'; margin-top: 15px; transition: 0.3s; }
+.auth-link { font-size: 11px; color: var(--ouro); cursor: pointer; margin-top: 10px; display: inline-block; text-decoration: underline; }
+
+/* ==========================================================
+   5. ÁREA DE CHAT E VISUALIZAÇÃO (VIEWPORT)
+   ========================================================== */
+.viewport { flex: 1; display: flex; flex-direction: column; position: relative; height: 100vh; background: transparent; }
+header { padding: 15px 25px; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 20px; background: rgba(10,10,10,0.2); backdrop-filter: blur(5px); }
+#chat-flow { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 25px; scroll-behavior: smooth; }
+.row { max-width: 800px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 5px; }
+.label { font-family: 'Orbitron'; font-size: 0.7rem; font-weight: 900; color: var(--ouro); }
+.content-box { padding: 12px 18px; border-radius: 12px; font-size: 15px; line-height: 1.6; max-width: 90%; backdrop-filter: blur(10px); word-wrap: break-word; }
+.ai-content { border-left: 2px solid var(--ouro); background: rgba(255,215,0,0.05); }
+.user-content { background: rgba(255,255,255,0.1); align-self: flex-start; border: 1px solid var(--border); }
+
+#welcome-screen { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; pointer-events: none; z-index: 0; }
+
+pre { background: #000; padding: 15px; border-radius: 10px; border: 1px solid #333; overflow-x: auto; margin: 10px 0; }
+code { font-family: 'Fira Code', monospace; color: #0f0; font-size: 14px; }
+
+/* ==========================================================
+   6. BARRA DE ENTRADA E FOOTER
+   ========================================================== */
+.input-area { padding: 20px; background: transparent; position: relative; z-index: 10; }
+.input-bar { max-width: 800px; margin: 0 auto; background: var(--input-bg); border: 1px solid var(--border); border-radius: 15px; display: flex; padding: 5px 15px; align-items: center; backdrop-filter: blur(20px); }
+#userInput { flex: 1; background: none; border: none; color: inherit; padding: 12px; outline: none; font-size: 16px; }
+
+.user-footer { border-top: 1px solid var(--border); padding-top: 15px; display: flex; align-items: center; gap: 10px; cursor: pointer; margin-top: auto; }
+#user-pic-sidebar { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 2px solid var(--ouro); }
+
+/* ==========================================================
+   7. BOTÃO "+" E TOOLBOX (SISTEMA DE FERRAMENTAS)
+   ========================================================== */
+#toolBox { 
+    display: none; position: absolute; bottom: 85px; left: 50%; transform: translateX(-50%); 
+    background: #111; width: 220px;
+    border: 1px solid var(--ouro); border-radius: 12px; padding: 10px; flex-direction: column; gap: 5px; z-index: 4000; box-shadow: 0 10px 30px #000; 
+}
+.tool-item { background: none; border: none; color: #fff; cursor: pointer; display: flex; align-items: center; gap: 10px; font-size: 13px; padding: 10px; border-radius: 8px; width: 100%; text-align: left; }
+.tool-item:hover { background: rgba(255,215,0,0.1); color: var(--ouro); }
+.tool-btn-plus { background: rgba(255,255,255,0.1); border: none; color: #fff; width: 35px; height: 35px; border-radius: 50%; cursor: pointer; font-size: 20px; display: flex; align-items: center; justify-content: center; transition: 0.3s; }
+.tool-btn-plus:hover { background: var(--ouro); color: #000; }
+
+/* SCROLLBAR PERSONALIZADA */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: rgba(255, 215, 0, 0.2); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ouro); }
+
+/* Ajuste Mobile-First para Celulares Pequenos */
+@media (max-width: 900px) {
+    .main-layout {
+        grid-template-columns: 1fr; /* Empilha a barra lateral e o conteúdo */
+        padding: 10px;
+    }
+    .sidebar {
+        position: relative;
+        top: 0;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); /* Quadradinhos menores */
+    }
+    .item { height: 70px; }
+}
+/* O texto 'EXNA' se adapta, o 'AI' (X) é fixo Dourado */
+.logo { 
+    color: var(--text-principal) !important; 
+}
+.logo span:last-child { /* Caso use span para o AI */
+    color: var(--ouro) !important;
+}
+
+/* Garante que o dourado seja fixo onde você quiser */
+.exna-marca-destaque {
+    color: var(--ouro) !important;
+}
+
+/* Corrigindo a centralização e o vazamento no Mobile */
+.welcome-screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centraliza verticalmente */
+    align-items: center;
+    height: 100vh; /* Ocupa exatamente a altura da tela */
+    width: 100vw;
+    position: fixed; /* Garante que não role para cima */
+    top: 0;
+    left: 0;
+    background: var(--fundo-principal); /* Cor de fundo */
+    z-index: 2000;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Ajuste do Logo na Welcome Screen */
+.welcome-screen .logo {
+    font-size: 2.5rem; /* Tamanho controlado */
+    margin-bottom: 10px;
+}
+
+/* Ajuste da barra de input que está lá embaixo */
+.input-area {
+    position: fixed;
+    bottom: 20px; /* Garante distância da barra do navegador */
+    width: calc(100% - 40px);
+    max-width: 600px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Barra de Cima Invisível */
+header, .navbar {
+    position: fixed !important;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background: transparent !important; /* Totalmente invisível */
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    /* Opcional: um leve efeito de vidro para destacar as barrinhas */
+    backdrop-filter: blur(5px); 
+}
+
+
+
+/* ==========================================================
+   ESTILO FINAL: RESPIRO EM CIMA E EM BAIXO + ROLAGEM
+   ========================================================== */
+
+#chat-flow { 
+    flex: 1; 
+    display: flex; 
+    flex-direction: column; 
+    
+    /* ROLAGEM */
+    overflow-y: auto; 
+    overflow-x: hidden;
+
+    /* OS LIMITES: 80px em cima e 100px em baixo */
+    /* Isso impede que a letra encoste nas barrinhas e no balão */
+    padding: 80px 20px 100px 20px !important; 
+    
+    gap: 15px; 
+    background: transparent;
+    scroll-behavior: smooth;
+    height: 100%;
+    box-sizing: border-box; /* Essencial para o cálculo do espaço */
+}
+
+/* A "Mola" que empurra as mensagens para baixo quando há poucas */
+#chat-flow::before {
+    content: "";
+    margin-top: auto !important;
+}
+
+/* LADOS SEPARADOS */
+.user-row { align-items: flex-end !important; }
+.ai-row { align-items: flex-start !important; }
+
+.user-content { 
+    align-self: flex-end; 
+    background: rgba(255, 255, 255, 0.1); 
+    border-radius: 15px 15px 0 15px; 
+}
+
+.ai-content { 
+    align-self: flex-start; 
+    background: rgba(255, 215, 0, 0.05); 
+    border-left: 3px solid #ffd700; 
+    border-radius: 15px 15px 15px 0; 
+}
+
+/* Estilo do scroll para ficar discreto */
+#chat-flow::-webkit-scrollbar {
+    width: 4px;
+}
+#chat-flow::-webkit-scrollbar-thumb {
+    background: rgba(255, 215, 0, 0.3);
+    border-radius: 10px;
+}
+
+/* Animação para a mensagem "nascer" e subir */
+@keyframes surgir {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.row { 
+    animation: surgir 0.3s ease-out; /* Dá o efeito de envio */
+}
+
+/* Estilo do Horário (pequeno e discreto) */
+.timestamp {
+    font-size: 0.65rem;
+    color: rgba(255, 255, 255, 0.4);
+    margin-top: 4px;
+    align-self: flex-end; /* No balão do usuário, fica na direita */
+}
+
+.ai-row .timestamp {
+    align-self: flex-start; /* No balão da IA, fica na esquerda */
+}
